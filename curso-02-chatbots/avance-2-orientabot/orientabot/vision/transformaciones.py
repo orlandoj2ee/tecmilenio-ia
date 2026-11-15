@@ -20,8 +20,13 @@ DESV_IMAGENET = [0.229, 0.224, 0.225]
 
 
 def a_cuadrado(imagen):
-    """Rellena con blanco (el color del papel) hasta que el ancho = alto. No deforma."""
-    imagen = imagen.convert('RGB')
+    """Rellena con blanco (el color del papel) hasta que el ancho = alto. No deforma.
+
+    Primero a GRIS y luego a RGB: la CNN se entrenó con documentos en escala de grises.
+    Antes, una foto a color entraba a color y el modelo veía algo distinto a lo que aprendió
+    (lo encontramos con una foto real subida a la app).
+    """
+    imagen = imagen.convert('L').convert('RGB')
     lado = max(imagen.size)
     return ImageOps.pad(imagen, (lado, lado), color=(255, 255, 255))
 
@@ -53,5 +58,10 @@ def transformacion(entrenamiento=False, incluir_base=True):
 
 
 def abrir(ruta):
-    """Abre una imagen del disco (cualquier formato)."""
-    return Image.open(ruta)
+    """Abre una imagen: acepta una ruta, un archivo en memoria o una imagen PIL ya abierta.
+
+    exif_transpose: el celular guarda la foto «acostada» y anota aparte (EXIF) cómo girarla.
+    Sin esto, el modelo veía el documento de lado (pasó con una foto real en los logs).
+    """
+    imagen = ruta if isinstance(ruta, Image.Image) else Image.open(ruta)
+    return ImageOps.exif_transpose(imagen)

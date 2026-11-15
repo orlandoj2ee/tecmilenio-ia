@@ -2,3 +2,8 @@ __pycache__/
 datos/rvl_cdip_parquet/
 datos/imagenes/
 datos/imagenes_mx/
+logs/conversaciones/
+logs/imagenes/
+logs/revision.md
+app/recursos/usuario.jpg
+app/recursos/logo.png

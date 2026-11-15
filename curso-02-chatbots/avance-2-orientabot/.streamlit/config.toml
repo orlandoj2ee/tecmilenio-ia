@@ -1,0 +1,12 @@
+[server]
+runOnSave = true
+
+# Colores inspirados en la identidad de Tecmilenio (fuente: análisis de terceros del logo,
+# no el manual oficial). Para ajustarlos, cambia los valores y recarga la página.
+[theme]
+base = "light"
+primaryColor = "#2C425D"              # azul oscuro: botones, enlaces, foco
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF3F8"  # barra lateral y cajas
+textColor = "#1F2D3D"
+font = "sans serif"

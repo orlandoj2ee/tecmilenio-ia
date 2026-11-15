@@ -9,16 +9,16 @@ ORIENTABOT MULTIMODAL · una sola ejecución (texto + imagen)
 
 ── Turno 2 · Texto + imagen que COINCIDEN (foto de celular de un ticket)
 👤 Estudiante: Ya pagué la reinscripción, ¿me la validas?   📎 mx_06_comprobante_ticket_foto.png
-   1. Texto  → intención: inscripcion (87%) · nodo del árbol: reinscripcion
+   1. Texto  → intención: inscripcion (87%) · nodo del árbol: re_pagos
    2. Imagen → documento: comprobante (58%) · 2.º lugar: otro (22%)
    3. Interpretación → ✓ Parece un **comprobante de pago**. Sirve para la inscripción o reinscripción: guárdalo hasta que se refleje en tu estado de cuenta. Es lo que normalmente se pide para el trámite de **inscripcion**.
-🤖 OrientaBot: Con gusto. Reinscripción. ¿Tu duda es sobre pagos o sobre materias?
+🤖 OrientaBot: El monto y la forma de pago de la reinscripción los informa Control Escolar o el portal de pagos institucional.
                ✓ Parece un **comprobante de pago**. Sirve para la inscripción o reinscripción: guárdalo hasta que se refleje en tu estado de cuenta. Es lo que normalmente se pide para el trámite de **inscripcion**.
 
 ── Turno 3 · Sigue el árbol de inscripción (memoria del Avance 1)
 👤 Estudiante: pagos
-   1. Texto  → intención: inscripcion (58%) · nodo del árbol: re_pagos
-🤖 OrientaBot: El monto y la forma de pago de la reinscripción los informa Control Escolar o el portal de pagos institucional.
+   1. Texto  → intención: desconocida (58%)
+🤖 OrientaBot: No identifiqué tu consulta. Intenta mencionar inscripciones, horarios, becas, constancias, Control Escolar o biblioteca.
 
 ── Turno 4 · Coinciden + cambia al árbol de becas
 👤 Estudiante: Ocupo info de becas porfa, ya llené la solicitud   📎 mx_04_formulario_escaneo.png
@@ -54,23 +54,22 @@ ORIENTABOT MULTIMODAL · una sola ejecución (texto + imagen)
    1. Texto  → intención: desconocida (18%)
    2. Imagen → documento: manuscrito (84%) · 2.º lugar: formulario (8%)
    3. Interpretación → Parece un documento **escrito a mano**. Los trámites requieren documentos impresos u oficiales.
-🤖 OrientaBot: No identifiqué tu consulta. Intenta mencionar inscripciones, horarios, becas, constancias, Control Escolar o biblioteca.
-               Parece un documento **escrito a mano**. Los trámites requieren documentos impresos u oficiales.
+🤖 OrientaBot: Parece un documento **escrito a mano**. Los trámites requieren documentos impresos u oficiales.
 
 ── Turno 9 · La CNN DUDA (< 50 %): pide otra foto
 👤 Estudiante: Va mi comprobante de la reinscripción   📎 mx_01_comprobante_escaneo.png
    1. Texto  → intención: inscripcion (57%) · nodo del árbol: reinscripcion
    2. Imagen → documento: comprobante (49%) · 2.º lugar: formulario (46%)
-   3. Interpretación → No estoy seguro de qué documento es (confianza 49%). Sube una foto más clara, de frente y con buena luz.
-🤖 OrientaBot: Con gusto. Reinscripción. ¿Tu duda es sobre pagos o sobre materias?
-               No estoy seguro de qué documento es (confianza 49%). Sube una foto más clara, de frente y con buena luz.
+   3. Interpretación → No reconozco bien este documento (confianza 49%). Por ahora reconozco constancias o cartas, solicitudes, comprobantes de pago y documentos escritos a mano; actas, INE y pasaportes todavía no. Si es uno de los que conozco, sube una foto de frente, completa y con buena luz.
+🤖 OrientaBot: Reinscripción. ¿Tu duda es sobre pagos o sobre materias?
+               No reconozco bien este documento (confianza 49%). Por ahora reconozco constancias o cartas, solicitudes, comprobantes de pago y documentos escritos a mano; actas, INE y pasaportes todavía no. Si es uno de los que conozco, sube una foto de frente, completa y con buena luz.
 
 ── Turno 10 · ERROR real: el ticket se confunde con «otro»
 👤 Estudiante: Ya pagué la inscripción, va el ticket   📎 mx_00_comprobante_ticket_escaneo.png
-   1. Texto  → intención: inscripcion (79%) · nodo del árbol: reinscripcion
+   1. Texto  → intención: inscripcion (79%) · nodo del árbol: re_pagos
    2. Imagen → documento: otro (65%) · 2.º lugar: comprobante (21%)
    3. Interpretación → No reconozco este documento como parte de un trámite escolar. Para trámites escolares sube una constancia, solicitud o comprobante.
-🤖 OrientaBot: Para orientarte mejor: Reinscripción. ¿Tu duda es sobre pagos o sobre materias?
+🤖 OrientaBot: El monto y la forma de pago de la reinscripción los informa Control Escolar o el portal de pagos institucional.
                No reconozco este documento como parte de un trámite escolar. Para trámites escolares sube una constancia, solicitud o comprobante.
 
 ── Turno 11 · Solo texto: despedida en spanglish

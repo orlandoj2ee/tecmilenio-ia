@@ -30,6 +30,8 @@ python scripts/paso_07_entrenar_cnn.py            # ~25 min en CPU; el modelo el
 python scripts/paso_08_evaluar_cnn.py
 # Integración (instrucción 9): conversación texto + imagen en una sola ejecución
 python scripts/paso_09_demo_integracion.py
+# App web local (chat + foto): http://localhost:8501
+streamlit run app/orientabot_app.py
 ```
 
 Los modelos de ResNet50 no se suben (94 MB cada uno); se regeneran con `paso_07`.
@@ -95,6 +97,8 @@ Apoyo:
 |---|---|
 | `gestor_avance1.py` | El chatbot del Avance 1 (árboles, memoria) con el motor intercambiable |
 | `asistente.py` | **OrientaBotMultimodal:** SVM + CNN + interpretación |
+| `contexto.py` | Memoria entre mensajes: seguimiento, ramas recordadas, duda |
+| `registro.py` | Log `.jsonl` de cada conversación con las decisiones y el feedback |
 
 **Configuración:** `orientabot/config.py` → rutas de las carpetas.
 
@@ -114,6 +118,10 @@ Apoyo:
 | 7 | `scripts/paso_07_entrenar_cnn.py` | 4 CNN en `modelos/` (~25 min en total) |
 | 8 | `scripts/paso_08_evaluar_cnn.py` | Las 5 evidencias, matrices de confusión |
 | 9 | `scripts/paso_09_demo_integracion.py` | **Conversación texto + imagen** |
+| App | `streamlit run app/orientabot_app.py` | **Chat web local** en http://localhost:8501 |
+| Logs | `scripts/revisar_logs.py` | Resume `logs/conversaciones/` en `logs/revision.md` |
+
+⚠️ La app se recarga sola si cambia `app/orientabot_app.py`, pero **no** si cambian los módulos de `orientabot/`: en ese caso hay que **reiniciar** Streamlit (Ctrl+C y volver a correrlo).
 
 
 ---
