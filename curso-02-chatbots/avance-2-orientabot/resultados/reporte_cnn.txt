@@ -1,0 +1,76 @@
+========================================================================================
+COMPARACIÓN DE EXPERIMENTOS (macro = promedio de las 5 clases)
+========================================================================================
+  experimento                     val  accuracy  precision  recall     F1  MX acc
+  efficientnet_b0·congelado     78.4%     77.2%      77.4%   77.2%  77.2%   73.0%
+  efficientnet_b0·fine_tuning   82.8%     81.6%      82.0%   81.6%  81.5%   75.5%
+  resnet50·congelado            70.8%     72.4%      73.7%   72.4%  72.4%   67.5%
+  resnet50·fine_tuning          83.8%     81.0%      81.4%   81.0%  81.1%   69.0%
+  (val = validación, con la que se eligió · MX = test de documentos mexicanos)
+
+========================================================================================
+ELEGIDO: efficientnet_b0·fine_tuning · test de RVL-CDIP (500 imágenes)
+========================================================================================
+  accuracy   81.6%
+  precision  82.0%
+  recall     81.6%
+  f1         81.5%
+
+Por clase:
+              precision    recall  f1-score   support
+
+       carta      0.763     0.900     0.826       100
+ comprobante      0.807     0.670     0.732       100
+  formulario      0.714     0.750     0.732       100
+  manuscrito      0.937     0.890     0.913       100
+        otro      0.879     0.870     0.874       100
+
+    accuracy                          0.816       500
+   macro avg      0.820     0.816     0.815       500
+weighted avg      0.820     0.816     0.815       500
+
+Confusiones más comunes (real → predicha):
+   19  comprobante  → formulario
+   13  formulario   → comprobante
+   12  comprobante  → carta
+    6  otro         → carta
+    6  formulario   → otro
+    5  manuscrito   → carta
+
+========================================================================================
+ELEGIDO · test de documentos mexicanos sintéticos (200 imágenes)
+========================================================================================
+  accuracy   75.5%
+  precision  80.8%
+  recall     75.5%
+  f1         71.4%
+
+Por clase:
+              precision    recall  f1-score   support
+
+       carta      0.800     1.000     0.889        40
+ comprobante      0.889     0.200     0.327        40
+  formulario      0.672     0.975     0.796        40
+  manuscrito      1.000     0.600     0.750        40
+        otro      0.678     1.000     0.808        40
+
+    accuracy                          0.755       200
+   macro avg      0.808     0.755     0.714       200
+weighted avg      0.808     0.755     0.714       200
+
+Por plantilla (aciertos / total):
+  carta                     22 /  22  (100%)
+  carta_oficio              18 /  18  (100%)
+  comprobante                5 /  15  (33%)   errores → formulario 10
+  comprobante_deposito       1 /  10  (10%)   errores → formulario 9
+  comprobante_ticket         2 /  15  (13%)   errores → otro 13
+  formulario                22 /  22  (100%)
+  formulario_inscripcion    17 /  18  (94%)   errores → comprobante 1
+  manuscrito                17 /  17  (100%)
+  manuscrito_libre           7 /  23  (30%)   errores → carta 10, otro 6
+  otro                      18 /  18  (100%)
+  otro_aviso                22 /  22  (100%)
+
+Por modo:
+  escaneo  72.3%  (94 documentos)
+  foto     78.3%  (106 documentos)

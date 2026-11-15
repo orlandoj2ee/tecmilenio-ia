@@ -1,0 +1,4 @@
+{
+  "nb": {"modelo": "nb", "representacion": "tfidf_char", "normalizacion": "jerga", "stop": true, "reduccion": "stem"},
+  "svm": {"modelo": "svm", "representacion": "tfidf_char", "normalizacion": "jerga", "stop": true, "reduccion": "stem"}
+}

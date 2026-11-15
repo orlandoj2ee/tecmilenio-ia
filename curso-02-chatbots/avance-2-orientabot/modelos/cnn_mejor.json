@@ -1,0 +1,9 @@
+{
+  "red": "efficientnet_b0",
+  "modo": "fine_tuning",
+  "exac_val": 0.828,
+  "minutos": 3.0,
+  "param_entrenados": 3162145,
+  "param_totales": 4013953,
+  "criterio": "Empate en validación con resnet50·fine_tuning (82.8 % vs 83.8 %: 5 imágenes de 500, dentro del ruido). Se elige la red más eficiente: 6× menos parámetros y 2× más rápida. Decisión tomada sin usar el test."
+}

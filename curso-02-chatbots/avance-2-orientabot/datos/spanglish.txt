@@ -1,0 +1,231 @@
+# =====================================================================
+# Anglicismos y jerga estudiantil · PROPUESTA PARA REVISAR
+# =====================================================================
+# Cómo revisar:
+#   - Borra la línea que no te guste. Lo que quede se usa.
+#   - Puedes editar o agregar líneas con el mismo formato.
+#   - Las líneas que empiezan con # se ignoran (comentarios).
+#
+# Secciones:
+#   [jerga]          escriben -> se normaliza a     (paso de normalización)
+#   [train:<intención>]  frases que se AGREGAN al entrenamiento
+#   [test:<intención>]   frases del test de spanglish (NUNCA se entrenan con ellas)
+#
+# Sustento: Fioritti (2023) — Monterrey usa más anglicismos que la CDMX,
+# sobre todo hablantes de 20–30 años y clase media-alta.
+# La jerga escolar es propuesta (no hay glosario publicado del Tec/Tecmilenio).
+#
+# Ojo con el test: lo escribí con OTRAS palabras que el train para que no sea
+# demasiado fácil, pero sigue siendo mi estilo. Si agregas frases tuyas, mejor.
+
+[jerga]
+# --- Anglicismos de trámite ---
+enrolar -> inscribir*
+enrolarme -> inscribirme*
+transcript -> calificaciones*
+kardex -> calificaciones*
+books -> libros*
+mail -> correo**
+email -> correo**
+e-mail -> correo**
+inbox -> correo**
+deadline -> fecha limite**
+help -> ayuda**
+# --- Verbos adaptados del inglés (Fioritti: checar, accesar) ---
+checar -> revisar****
+chequear -> revisar*
+chekar -> revisar*
+accesar -> entrar*
+loguearme -> entrar*
+logearme -> entrar*
+# --- Jerga mexicana / regia ---
+ocupo -> necesito***
+ocupamos -> necesitamos***
+urge -> necesito**
+chance -> oportunidad****
+profe -> profesor**
+# --- Abreviaturas de chat ---
+porfa -> por favor***
+porfis -> por favor***
+plis -> por favor***
+pls -> por favor***
+plz -> por favor***
+xfa -> por favor***
+q -> que*
+k -> que*
+xq -> porque*
+pq -> porque*
+tmb -> tambien***
+tb -> tambien*
+dnd -> donde*
+info -> informacion*
+# --- Saludos, gracias y despedidas en inglés ---
+hi -> hola*
+hey -> hola****
+holi -> hola**
+holis -> hola**
+thx -> gracias**
+thanks -> gracias**
+ty -> gracias**
+bye -> adios*
+# --- Pronunciado a la mexicana ---
+oki -> ok*
+okis -> ok*
+sip -> si*
+nop -> no*
+
+
+# =====================================================================
+# FRASES (decididas por Claude, 14 nov)
+# Regla: solo anglicismos y jerga que quedaron en [jerga] (los que marcaste),
+# más 4 de uso general en México: password, wifi, gym, bro.
+# Se quitaron las frases con schedule, scholarship, library, online, classes,
+# hello, asap, fee, bug… y las que estaban casi completas en inglés.
+# =====================================================================
+
+[train:inscripcion]
+Ocupo enrolarme en las materias de enero
+¿Cuál es el deadline de la reinscripción?
+¿Me das chance de inscribirme tarde?
+Ya hice el pago, ¿cómo checo que quedé inscrito?
+Porfa, ¿cómo me enrolo para nuevo ingreso?
+Ocupo info de la reinscripción, me urge
+
+[train:horarios]
+¿Dónde checo mi horario?
+No me carga el horario en el portal, ¿lo pueden checar?
+Ocupo mi horario porfa, me urge
+¿Me mandan mi horario por mail?
+Hey, ¿ya salió el horario del semestre?
+
+[train:constancias]
+Ocupo checar mi kardex
+¿Cómo pido mi transcript oficial?
+¿La constancia me llega por mail?
+¿La constancia digital tiene validez o la ocupo física?
+¿Cuánto tarda en salir mi constancia? La ocupo para el lunes
+Me urge una constancia para mi trabajo
+
+[train:becas]
+¿Cuál es el deadline para pedir beca?
+Me bajaron el porcentaje de beca, ¿por qué?
+¿Me dan chance de renovar la beca aunque reprobé una?
+¿Qué promedio ocupo para mantener mi beca?
+¿Puedo aplicar a beca Tec siendo de nuevo ingreso?
+Ocupo info de becas porfa
+
+[train:biblioteca]
+¿Cómo pido unos books prestados?
+¿Cuál es el deadline para regresar el libro?
+Ocupo un libro para mi clase, ¿la biblio lo tiene?
+¿Se puede reservar un cubículo en la biblio?
+¿Me avisan por mail cuando vence mi préstamo?
+¿Hay chance de renovar mi préstamo?
+
+[train:control_escolar]
+¿Cuál es el mail de Servicios Escolares?
+¿Hay un inbox para mandar dudas a Control Escolar?
+¿Me pasas el contacto de escolares?
+¿Escolares tiene WhatsApp o solo mail?
+Ocupo que escolares me corrija mi nombre en el sistema
+Me urge hablar con alguien de escolares
+
+[train:ayuda]
+Help
+Help me, no sé qué hacer
+¿Cómo funcionas? Explícame rápido
+Help porfa
+Ocupo info de qué puedes hacer
+Hey, ¿qué opciones tienes?
+
+[train:saludo]
+Hi
+Hey
+Holi, ¿qué tal?
+Hi, ¿cómo estás?
+Holis bot
+Hi, buenos días
+
+[train:agradecimiento]
+Thx
+Thanks!
+Ty
+Gracias, me salvaste
+Thanks, muy útil
+Oki, gracias
+Ok thanks
+
+[train:despedida]
+Bye
+Ok bye, gracias
+Nos vemos, bye
+Bye bye, que estés bien
+Oki, bye
+
+[train:desconocida]
+Mi password del portal no funciona
+No puedo loguearme a Canvas
+¿Dónde está el gym?
+¿Cuál es el wifi del campus?
+¿Me ayudas con la tarea del profe de cálculo?
+¿Hay chance de cambiarme de carrera?
+
+
+# =====================================================================
+# TEST de spanglish — estas NO se entrenan. Miden si el bot entiende anglicismos.
+# =====================================================================
+
+[test:inscripcion]
+Bro, ¿cómo me registro para el próximo semestre?
+¿Ya puedo enrolarme? Me urge
+Plis, ¿cuándo cierra el registro de materias?
+
+[test:horarios]
+¿Dónde veo mi horario? No lo encuentro, plis
+Me salen dos clases encimadas, ¿me checan eso?
+¿Ya está el horario del próximo semestre? Thx
+
+[test:constancias]
+¿Cómo saco mi transcript?
+Ocupo una carta que diga que soy alumno, porfa
+Necesito mi kardex para unas prácticas
+
+[test:becas]
+¿Cómo aplico para una beca?
+¿Hay chance de que me den descuento por promedio?
+Se me cayó la beca, ¿qué hago? Me urge
+
+[test:biblioteca]
+¿A qué hora cierra la biblio?
+Quiero unos books prestados pero no sé cómo
+Perdí un libro de la biblio, ¿cuánto me cobran?
+
+[test:control_escolar]
+¿A qué email le escribo a escolares?
+¿Dónde está la oficina de escolares? Plis
+¿Cómo contacto a escolares? Ocupo una cita
+
+[test:ayuda]
+Help plz
+No le entiendo al bot, ¿qué opciones hay?
+¿Qué info me puedes dar?
+
+[test:saludo]
+Hey bot
+Hi, buenas tardes
+Holis, ¿hay alguien?
+
+[test:agradecimiento]
+Thanks bro
+Ty, eres el mejor
+Mil thanks
+
+[test:despedida]
+Bye, nos vemos
+Ok, me voy, bye
+Sale, bye, thx
+
+[test:desconocida]
+No puedo accesar a mi correo
+Se me olvidó mi password
+¿El profe de inglés da asesorías?

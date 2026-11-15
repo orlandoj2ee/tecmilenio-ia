@@ -1,0 +1,79 @@
+============================================================================================
+ORIENTABOT MULTIMODAL · una sola ejecución (texto + imagen)
+============================================================================================
+
+── Turno 1 · Solo texto: saludo con jerga
+👤 Estudiante: Holi, buenas tardes
+   1. Texto  → intención: saludo (92%)
+🤖 OrientaBot: ¡Hola! Soy OrientaBot. Consulta sobre inscripciones, horarios, becas, constancias o biblioteca.
+
+── Turno 2 · Texto + imagen que COINCIDEN (foto de celular de un ticket)
+👤 Estudiante: Ya pagué la reinscripción, ¿me la validas?   📎 mx_06_comprobante_ticket_foto.png
+   1. Texto  → intención: inscripcion (87%) · nodo del árbol: reinscripcion
+   2. Imagen → documento: comprobante (58%) · 2.º lugar: otro (22%)
+   3. Interpretación → ✓ Parece un **comprobante de pago**. Sirve para la inscripción o reinscripción: guárdalo hasta que se refleje en tu estado de cuenta. Es lo que normalmente se pide para el trámite de **inscripcion**.
+🤖 OrientaBot: Con gusto. Reinscripción. ¿Tu duda es sobre pagos o sobre materias?
+               ✓ Parece un **comprobante de pago**. Sirve para la inscripción o reinscripción: guárdalo hasta que se refleje en tu estado de cuenta. Es lo que normalmente se pide para el trámite de **inscripcion**.
+
+── Turno 3 · Sigue el árbol de inscripción (memoria del Avance 1)
+👤 Estudiante: pagos
+   1. Texto  → intención: inscripcion (58%) · nodo del árbol: re_pagos
+🤖 OrientaBot: El monto y la forma de pago de la reinscripción los informa Control Escolar o el portal de pagos institucional.
+
+── Turno 4 · Coinciden + cambia al árbol de becas
+👤 Estudiante: Ocupo info de becas porfa, ya llené la solicitud   📎 mx_04_formulario_escaneo.png
+   1. Texto  → intención: becas (80%) · nodo del árbol: becas_solicitar
+   2. Imagen → documento: formulario (95%) · 2.º lugar: comprobante (4%)
+   3. Interpretación → ✓ Parece un **formulario o solicitud**. Revisa que esté completo y firmado antes de entregarlo en Servicios Escolares. Es lo que normalmente se pide para el trámite de **becas**.
+🤖 OrientaBot: Con gusto. Solicitud nueva. ¿Quieres conocer los requisitos o las fechas de la convocatoria?
+               ✓ Parece un **formulario o solicitud**. Revisa que esté completo y firmado antes de entregarlo en Servicios Escolares. Es lo que normalmente se pide para el trámite de **becas**.
+
+── Turno 5 · Llega a la respuesta final del árbol de becas
+👤 Estudiante: requisitos
+   1. Texto  → intención: becas (38%) · nodo del árbol: be_requisitos
+🤖 OrientaBot: Los requisitos de cada beca vienen en su convocatoria. El área de Becas te orienta sobre cuál te conviene.
+
+── Turno 6 · NO coinciden: pide constancia y sube un formulario
+👤 Estudiante: Necesito entregar mi constancia de estudios   📎 mx_05_formulario_inscripcion_escaneo.png
+   1. Texto  → intención: constancias (90%) · nodo del árbol: const_estudios
+   2. Imagen → documento: formulario (95%) · 2.º lugar: comprobante (5%)
+   3. Interpretación → ⚠️ Parece un **formulario o solicitud**. Revisa que esté completo y firmado antes de entregarlo en Servicios Escolares. Para **constancias** normalmente se pide una carta o constancia; esto parece un formulario o solicitud.
+🤖 OrientaBot: Con gusto. De estudios. ¿Quieres saber cómo pedirla o cuánto cuesta y tarda?
+               ⚠️ Parece un **formulario o solicitud**. Revisa que esté completo y firmado antes de entregarlo en Servicios Escolares. Para **constancias** normalmente se pide una carta o constancia; esto parece un formulario o solicitud.
+
+── Turno 7 · Corrige el documento y termina el árbol de constancias
+👤 Estudiante: ¿Cómo la pido? Ya tengo esta   📎 mx_06_carta_escaneo.png
+   1. Texto  → intención: constancias (53%) · nodo del árbol: co_est_tramite
+   2. Imagen → documento: carta (97%) · 2.º lugar: otro (1%)
+   3. Interpretación → ✓ Parece una **carta o constancia**. Si es una constancia de estudios, revisa que tenga firma y sello. Es lo que normalmente se pide para el trámite de **constancias**.
+🤖 OrientaBot: La constancia de estudios se solicita en Control Escolar o en el portal de trámites, si tu institución lo tiene.
+               ✓ Parece una **carta o constancia**. Si es una constancia de estudios, revisa que tenga firma y sello. Es lo que normalmente se pide para el trámite de **constancias**.
+
+── Turno 8 · Documento escrito a mano (y texto fuera de alcance)
+👤 Estudiante: Les mando el justificante de mi falta   📎 mx_06_manuscrito_escaneo.png
+   1. Texto  → intención: desconocida (18%)
+   2. Imagen → documento: manuscrito (84%) · 2.º lugar: formulario (8%)
+   3. Interpretación → Parece un documento **escrito a mano**. Los trámites requieren documentos impresos u oficiales.
+🤖 OrientaBot: No identifiqué tu consulta. Intenta mencionar inscripciones, horarios, becas, constancias, Control Escolar o biblioteca.
+               Parece un documento **escrito a mano**. Los trámites requieren documentos impresos u oficiales.
+
+── Turno 9 · La CNN DUDA (< 50 %): pide otra foto
+👤 Estudiante: Va mi comprobante de la reinscripción   📎 mx_01_comprobante_escaneo.png
+   1. Texto  → intención: inscripcion (57%) · nodo del árbol: reinscripcion
+   2. Imagen → documento: comprobante (49%) · 2.º lugar: formulario (46%)
+   3. Interpretación → No estoy seguro de qué documento es (confianza 49%). Sube una foto más clara, de frente y con buena luz.
+🤖 OrientaBot: Con gusto. Reinscripción. ¿Tu duda es sobre pagos o sobre materias?
+               No estoy seguro de qué documento es (confianza 49%). Sube una foto más clara, de frente y con buena luz.
+
+── Turno 10 · ERROR real: el ticket se confunde con «otro»
+👤 Estudiante: Ya pagué la inscripción, va el ticket   📎 mx_00_comprobante_ticket_escaneo.png
+   1. Texto  → intención: inscripcion (79%) · nodo del árbol: reinscripcion
+   2. Imagen → documento: otro (65%) · 2.º lugar: comprobante (21%)
+   3. Interpretación → No reconozco este documento como parte de un trámite escolar. Para trámites escolares sube una constancia, solicitud o comprobante.
+🤖 OrientaBot: Para orientarte mejor: Reinscripción. ¿Tu duda es sobre pagos o sobre materias?
+               No reconozco este documento como parte de un trámite escolar. Para trámites escolares sube una constancia, solicitud o comprobante.
+
+── Turno 11 · Solo texto: despedida en spanglish
+👤 Estudiante: Bye, nos vemos
+   1. Texto  → intención: despedida (89%)
+🤖 OrientaBot: ¡Hasta luego! Gracias por consultar OrientaBot.
