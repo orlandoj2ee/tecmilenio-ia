@@ -6,7 +6,7 @@ Código de las tareas de la maestría. Cada curso tiene su carpeta y cada entreg
 
 | Curso | Carpeta | Entregas |
 |---|---|---|
-| Aplicaciones con Inteligencia Artificial (chatbots) | [`curso-02-chatbots/`](curso-02-chatbots/) | Avance 1 · Avance 2 |
+| Aplicaciones con Inteligencia Artificial (chatbots) | [`curso-02-chatbots/`](curso-02-chatbots/) | Avance 1 · Avance 2 · Proyecto Final |
 
 ## Convenciones
 

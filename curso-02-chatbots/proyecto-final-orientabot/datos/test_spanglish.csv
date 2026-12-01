@@ -1,0 +1,34 @@
+texto,intencion
+"Bro, ¿cómo me registro para el próximo semestre?",inscripcion
+¿Ya puedo enrolarme? Me urge,inscripcion
+"Plis, ¿cuándo cierra el registro de materias?",inscripcion
+"¿Dónde veo mi horario? No lo encuentro, plis",horarios
+"Me salen dos clases encimadas, ¿me checan eso?",horarios
+¿Ya está el horario del próximo semestre? Thx,horarios
+¿Cómo saco mi transcript?,constancias
+"Ocupo una carta que diga que soy alumno, porfa",constancias
+Necesito mi kardex para unas prácticas,constancias
+¿Cómo aplico para una beca?,becas
+¿Hay chance de que me den descuento por promedio?,becas
+"Se me cayó la beca, ¿qué hago? Me urge",becas
+¿A qué hora cierra la biblio?,biblioteca
+Quiero unos books prestados pero no sé cómo,biblioteca
+"Perdí un libro de la biblio, ¿cuánto me cobran?",biblioteca
+¿A qué email le escribo a escolares?,control_escolar
+¿Dónde está la oficina de escolares? Plis,control_escolar
+¿Cómo contacto a escolares? Ocupo una cita,control_escolar
+Help plz,ayuda
+"No le entiendo al bot, ¿qué opciones hay?",ayuda
+¿Qué info me puedes dar?,ayuda
+Hey bot,saludo
+"Hi, buenas tardes",saludo
+"Holis, ¿hay alguien?",saludo
+Thanks bro,agradecimiento
+"Ty, eres el mejor",agradecimiento
+Mil thanks,agradecimiento
+"Bye, nos vemos",despedida
+"Ok, me voy, bye",despedida
+"Sale, bye, thx",despedida
+No puedo accesar a mi correo,desconocida
+Se me olvidó mi password,desconocida
+¿El profe de inglés da asesorías?,desconocida

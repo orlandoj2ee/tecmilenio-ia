@@ -1,0 +1,34 @@
+{
+  "efficientnet_b0\u00b7congelado": {
+    "red": "efficientnet_b0",
+    "modo": "congelado",
+    "exac_val": 0.784,
+    "minutos": 3.6,
+    "param_entrenados": 6405,
+    "param_totales": 4013953
+  },
+  "efficientnet_b0\u00b7fine_tuning": {
+    "red": "efficientnet_b0",
+    "modo": "fine_tuning",
+    "exac_val": 0.828,
+    "minutos": 3.0,
+    "param_entrenados": 3162145,
+    "param_totales": 4013953
+  },
+  "resnet50\u00b7congelado": {
+    "red": "resnet50",
+    "modo": "congelado",
+    "exac_val": 0.708,
+    "minutos": 8.6,
+    "param_entrenados": 10245,
+    "param_totales": 23518277
+  },
+  "resnet50\u00b7fine_tuning": {
+    "red": "resnet50",
+    "modo": "fine_tuning",
+    "exac_val": 0.838,
+    "minutos": 6.6,
+    "param_entrenados": 14974981,
+    "param_totales": 23518277
+  }
+}

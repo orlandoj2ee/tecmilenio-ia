@@ -1,0 +1,77 @@
+==========================================================================================
+NB · {'modelo': 'nb', 'representacion': 'tfidf_char', 'normalizacion': 'jerga', 'stop': True, 'reduccion': 'stem'}
+==========================================================================================
+
+Test Avance 1 (200)
+  Exactitud sin umbral      : 84.5%   F1 macro: 80.9%
+  Exactitud con umbral 0.10 : 84.5%   F1 macro: 80.9%   (fallback: 4%)
+  Limpias: 84.6%   Con errores de escritura: 84.3%
+
+Test spanglish (33)
+  Exactitud sin umbral      : 90.9%   F1 macro: 90.6%
+  Exactitud con umbral 0.10 : 90.9%   F1 macro: 90.6%   (fallback: 6%)
+
+  Umbral elegido por CV: 0.10 (exactitud en CV: 72.9%)
+==========================================================================================
+SVM · {'modelo': 'svm', 'representacion': 'tfidf_char', 'normalizacion': 'jerga', 'stop': True, 'reduccion': 'stem'}
+==========================================================================================
+
+Test Avance 1 (200)
+  Exactitud sin umbral      : 90.0%   F1 macro: 86.8%
+  Exactitud con umbral 0.20 : 90.0%   F1 macro: 86.8%   (fallback: 8%)
+  Limpias: 92.3%   Con errores de escritura: 85.7%
+
+Test spanglish (33)
+  Exactitud sin umbral      : 100.0%   F1 macro: 100.0%
+  Exactitud con umbral 0.20 : 100.0%   F1 macro: 100.0%   (fallback: 9%)
+
+  Umbral elegido por CV: 0.20 (exactitud en CV: 79.8%)
+
+==========================================================================================
+POR INTENCIÓN · SVM con umbral 0.20 vs. REGLAS del Avance 1 (200 preguntas)
+==========================================================================================
+                 precision    recall  f1-score   support
+
+ agradecimiento       0.55      1.00      0.71         6
+          ayuda       0.71      0.83      0.77         6
+          becas       0.91      0.95      0.93        21
+     biblioteca       1.00      0.81      0.90        16
+    constancias       1.00      1.00      1.00        26
+control_escolar       0.83      1.00      0.91        10
+    desconocida       0.87      0.54      0.67        24
+      despedida       0.86      1.00      0.92         6
+       horarios       0.91      0.94      0.92        32
+    inscripcion       1.00      0.96      0.98        45
+         saludo       0.73      1.00      0.84         8
+
+       accuracy                           0.90       200
+      macro avg       0.85      0.91      0.87       200
+   weighted avg       0.91      0.90      0.90       200
+
+  intención          n   reglas      svm   cambio
+  agradecimiento     6      33%     100%     +67 pts
+  ayuda              6      67%      83%     +17 pts
+  becas             21      57%      95%     +38 pts
+  biblioteca        16      56%      81%     +25 pts
+  constancias       26      62%     100%     +38 pts
+  control_escolar   10      60%     100%     +40 pts
+  desconocida       24      71%      54%     -17 pts
+  despedida          6      67%     100%     +33 pts
+  horarios          32      66%      94%     +28 pts
+  inscripcion       45      69%      96%     +27 pts
+  saludo             8     100%     100%      +0 pts
+  TOTAL            200      65%      90%
+  Reglas → limpias 77% · con errores 43%
+
+Confusiones más comunes (esperada → detectada):
+    3  desconocida      → saludo
+    3  desconocida      → agradecimiento
+    2  desconocida      → ayuda
+    2  horarios         → control_escolar
+    2  biblioteca       → horarios
+    1  becas            → agradecimiento
+    1  desconocida      → despedida
+    1  desconocida      → horarios
+
+Errores del test de spanglish:
+  ninguno

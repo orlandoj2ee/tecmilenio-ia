@@ -1,0 +1,1005 @@
+texto,intencion,origen,errores,grupo
+Quiero entrar a la universidad el próximo ciclo,inscripcion,escrita,,1
+kiefo entrar a la univwrsidad el proximo ciclo,inscripcion,aumentada,sin_acentos+abreviatura+tecla_vecina+tecla_vecina,1
+¿Cuál es el proceso de admisión?,inscripcion,escrita,,2
+"oye, caul es el proceso de admision? xfa",inscripcion,aumentada,sin_acentos+abreviatura+letras_cambiadas,2
+"Soy aspirante, ¿qué sigue después del examen?",inscripcion,escrita,,3
+"una preggunta, soy aspirante, q sigue dedpues del examen?!!",inscripcion,aumentada,sin_acentos+abreviatura+tecla_vecina+sobra_letra,3
+"Ya pasé el examen de admisión, ¿y ahora?",inscripcion,escrita,,4
+"ya pzse el exmen de admision, y ahora? grax",inscripcion,aumentada,sin_acentos+abreviatura+falta_letra+tecla_vecina,4
+Ocupo apartar mi lugar para el siguiente cuatrimestre,inscripcion,escrita,,5
+ocupo apartar mi lugar para el siguiente cuatrimestre graccias,inscripcion,aumentada,sin_acentos+sobra_letra,5
+¿Cómo me registro como alumno nuevo?,inscripcion,escrita,,6
+"disculpa, como me registro como alumno nudvo? xfa",inscripcion,aumentada,sin_acentos+abreviatura+tecla_vecina,6
+Voy a entrar de nuevo ingreso,inscripcion,escrita,,7
+voy a entrar de nuevo ingreao grax,inscripcion,aumentada,sin_acentos+abreviatura+tecla_vecina,7
+¿Qué papeles entrego para quedar inscrito?,inscripcion,escrita,,8
+"disculpa, q papeles entrego pzra qdar inscrito? por favor",inscripcion,aumentada,sin_acentos+abreviatura+tecla_vecina,8
+Necesito darme de alta en el semestre que viene,inscripcion,escrita,,9
+"disculpa, necesito darme de alta en el semeatre q viene",inscripcion,aumentada,sin_acentos+abreviatura+tecla_vecina,9
+¿El trámite de ingreso se hace en línea o en persona?,inscripcion,escrita,,10
+¿El trámite de ingreso se hacce en lína o en persona? xfa,inscripcion,aumentada,abreviatura+sobra_letra+falta_letra,10
+Quiero volver a inscribirme después de un periodo fuera,inscripcion,escrita,,11
+quero volver a inscribirme despues de un periodo fuera por favor,inscripcion,aumentada,sin_acentos+falta_letra,11
+¿Cuándo es la reinscripción de enero?,inscripcion,escrita,,12
+cuaando es la reinscripcion de enero?!!,inscripcion,aumentada,sin_acentos+sobra_letra,12
+¿Me puedo reinscribir si debo una materia?,inscripcion,escrita,,13
+"oye, me puedo reinscribir si debo una materia? graax",inscripcion,aumentada,sin_acentos+abreviatura+sobra_letra,13
+No alcancé a reinscribirme a tiempo,inscripcion,escrita,,14
+No alacncé a reinscribirme a tiempo!!,inscripcion,aumentada,letras_cambiadas,14
+¿Qué pasos sigo para reinscribirme?,inscripcion,escrita,,15
+que pasos siho para reinscrbirme?!!,inscripcion,aumentada,sin_acentos+tecla_vecina+falta_letra,15
+¿Hay fecha límite para inscribir materias?,inscripcion,escrita,,16
+"discuulpa, hay fecha limite pa inscribir materrias? gracias",inscripcion,aumentada,sin_acentos+abreviatura+sobra_letra+sobra_letra,16
+Quiero cargar mis materias del próximo semestre,inscripcion,escrita,,17
+"oye, quiiero cargar mis materias del proximo semestre",inscripcion,aumentada,sin_acentos+sobra_letra,17
+¿Cómo selecciono mis materias?,inscripcion,escrita,,18
+como selecciono mis mayerias?,inscripcion,aumentada,sin_acentos+tecla_vecina,18
+¿En qué banco deposito la cuota de ingreso?,inscripcion,escrita,,19
+"disculpa, en q bano deposito la cuota de ingreso?",inscripcion,aumentada,sin_acentos+abreviatura+falta_letra,19
+¿La inscripción tiene algún costo extra?,inscripcion,escrita,,20
+la inscripcion tiene algun cossto extra? grax,inscripcion,aumentada,sin_acentos+abreviatura+sobra_letra,20
+"Mi hermano quiere estudiar aquí, ¿cómo se inscribe?",inscripcion,escrita,,21
+"mi hermano quiere estudira aquu, como se inscribe?",inscripcion,aumentada,sin_acentos+letras_cambiadas+tecla_vecina,21
+¿Qué requisitos piden a los de nuevo ingreso?,inscripcion,escrita,,22
+"disculpa, que requisitos piden a los de nuevo ingfeso?",inscripcion,aumentada,sin_acentos+tecla_vecina,22
+"Me falta el certificado de prepa, ¿me puedo inscribir igual?",inscripcion,escrita,,23
+"hola, me falta el certificado de prepa, me puedo inscribir igal?",inscripcion,aumentada,sin_acentos+falta_letra,23
+¿Aceptan inscripciones tardías?,inscripcion,escrita,,24
+"Una pregunta, ¿acetpan inscripciones tardías?",inscripcion,aumentada,letras_cambiadas,24
+Inscripción para el periodo de agosto,inscripcion,escrita,,25
+inscripcion para el perido de agosto gracias,inscripcion,aumentada,sin_acentos+falta_letra,25
+Reinscripción,inscripcion,escrita,,26
+Reinsceipción!!,inscripcion,aumentada,tecla_vecina,26
+Proceso de inscripción,inscripcion,escrita,,27
+procso de inscripcion,inscripcion,aumentada,sin_acentos+falta_letra,27
+¿Hasta qué día puedo reinscribirme?,inscripcion,escrita,,28
+"hola, hatsa que dia puedo reinscribirme?!!",inscripcion,aumentada,sin_acentos+letras_cambiadas,28
+Vengo de otra universidad y quiero entrar aquí,inscripcion,escrita,,29
+"oye, vengo de otra universidad y quiefo entrar aqiu!!",inscripcion,aumentada,sin_acentos+tecla_vecina+letras_cambiadas,29
+¿Cómo me cambio de escuela a esta universidad?,inscripcion,escrita,,30
+como me camibo de escuela a eata universidad?,inscripcion,aumentada,sin_acentos+letras_cambiadas+tecla_vecina,30
+Quiero continuar mis estudios el siguiente periodo,inscripcion,escrita,,31
+"Hola, quiero continuar mis esutdios el siguiente periodo!!",inscripcion,aumentada,letras_cambiadas,31
+¿Qué necesito para no perder mi lugar?,inscripcion,escrita,,32
+que necesito pra no perdre mi lugar?,inscripcion,aumentada,sin_acentos+letras_cambiadas+falta_letra,32
+Ayúdame a inscribirme,inscripcion,escrita,,33
+"oye, ayudaem a inscribirme!!",inscripcion,aumentada,sin_acentos+letras_cambiadas,33
+"Me interesa estudiar aquí, ¿por dónde empiezo?",inscripcion,escrita,,34
+"disculpa, me interesa estudiar aqui, por dnode empiezo? gracias",inscripcion,aumentada,sin_acentos+letras_cambiadas,34
+¿Ya está abierto el registro de nuevo ingreso?,inscripcion,escrita,,35
+ya esga abierto el rgeistro de nuevo ingreso?,inscripcion,aumentada,sin_acentos+tecla_vecina+letras_cambiadas,35
+"Entrego mis documentos de ingreso, ¿a dónde?",inscripcion,escrita,,36
+"enntrego mis documentos de ingreso, a donde?",inscripcion,aumentada,sin_acentos+sobra_letra,36
+¿Puedo inscribirme a medio tiempo?,inscripcion,escrita,,37
+¿Puedo inscribirme a meddio tiempo? gracias,inscripcion,aumentada,sobra_letra,37
+Quiero mi alta en el sistema para el nuevo ciclo,inscripcion,escrita,,38
+"Disculpa, quiero mi alta en el sistema paara el nuevo ciclo",inscripcion,aumentada,sobra_letra,38
+¿Cuándo publican la lista de admitidos?,inscripcion,escrita,,39
+cuando publucan la lista de admitidos? por favor,inscripcion,aumentada,sin_acentos+tecla_vecina,39
+¿Me confirmas si quedé inscrito?,inscripcion,escrita,,40
+"Una pregunta, ¿me confirmas si qedé inscrito?",inscripcion,aumentada,falta_letra,40
+¿Cuál es mi horario de este semestre?,horarios,escrita,,41
+cual es mi horario de este seemstre? por favor,horarios,aumentada,sin_acentos+letras_cambiadas,41
+¿A qué hora entro el lunes?,horarios,escrita,,42
+a que hora etro el lunes?!!,horarios,aumentada,sin_acentos+falta_letra,42
+Quiero bajar mi horario en PDF,horarios,escrita,,43
+Quiero bajsr mi horrio en PDF,horarios,aumentada,tecla_vecina+falta_letra,43
+Necesito ver mi carga de materias con horas,horarios,escrita,,44
+"dsculpa, necesito ver mi carga de materias con horas",horarios,aumentada,sin_acentos+falta_letra,44
+¿En qué salón me toca la clase de mate?,horarios,escrita,,45
+¿En qué salón me toca la clase de mat?,horarios,aumentada,falta_letra,45
+¿Qué días tengo clase?,horarios,escrita,,46
+"oye, que dias tengo clawe?",horarios,aumentada,sin_acentos+tecla_vecina,46
+Se me empalman dos materias,horarios,escrita,,47
+se me empalmsn dos materias!!,horarios,aumentada,sin_acentos+tecla_vecina,47
+Tengo dos clases a la misma hora,horarios,escrita,,48
+Tengo dos clases a la misma hra grax,horarios,aumentada,abreviatura+falta_letra,48
+¿Puedo mover una materia a la tarde?,horarios,escrita,,49
+"Discupla, ¿puedo mover una materia a la tarde? xfa",horarios,aumentada,abreviatura+letras_cambiadas,49
+Quiero pasarme al turno matutino,horarios,escrita,,50
+kiero pasarme al turon matutino,horarios,aumentada,sin_acentos+abreviatura+letras_cambiadas,50
+¿Hay grupo vespertino para Física?,horarios,escrita,,51
+hay grypo vespertino para fisica? xfa,horarios,aumentada,sin_acentos+abreviatura+tecla_vecina,51
+¿Cuándo inicia el semestre?,horarios,escrita,,52
+cuanddo inicka el semestre?!!,horarios,aumentada,sin_acentos+tecla_vecina+sobra_letra,52
+¿Qué día arrancan las clases?,horarios,escrita,,53
+"Disuclpa, ¿qué día arrancan las clases? xfa",horarios,aumentada,abreviatura+letras_cambiadas,53
+¿Las clases serán en línea o en el campus?,horarios,escrita,,54
+"Hila, ¿las clases serán en línea o en el campus?!!",horarios,aumentada,tecla_vecina,54
+Mi horario no se ve en el portal,horarios,escrita,,55
+"Una preguntta, mi horario no se ve en el portal!!",horarios,aumentada,sobra_letra,55
+Aparece una materia que no metí en mi horario,horarios,escrita,,56
+"Hola, aparece una materia q no metí en mi horario gravias",horarios,aumentada,abreviatura+tecla_vecina,56
+¿A qué hora termina mi última clase?,horarios,escrita,,57
+a q hora termina mi ultmia clase?,horarios,aumentada,sin_acentos+abreviatura+letras_cambiadas,57
+¿Dónde está la lista de grupos y horas?,horarios,escrita,,58
+donde esta la lista de grrupos y horas?,horarios,aumentada,sin_acentos+sobra_letra,58
+Horario de clases,horarios,escrita,,59
+Horqrio de clases grax,horarios,aumentada,abreviatura+tecla_vecina,59
+¿Me pasas el horario del grupo 3B?,horarios,escrita,,60
+"oye, me pasas el hroario del grupo 3b? grax",horarios,aumentada,sin_acentos+abreviatura+letras_cambiadas,60
+¿Ya publicaron la programación de materias?,horarios,escrita,,61
+"Una pregunta, ¿ya publicaron la programación de matrias?!!",horarios,aumentada,falta_letra,61
+¿Cuántas horas a la semana es cada materia?,horarios,escrita,,62
+"Una pregunta, ¿cuántas horas a la semana es caad materka? grax",horarios,aumentada,abreviatura+letras_cambiadas+tecla_vecina,62
+¿Puedo cambiarme de grupo?,horarios,escrita,,63
+"Dusculpa, ¿puedo cambiarme de grupo?!!",horarios,aumentada,tecla_vecina,63
+"No me gusta mi horario, ¿se puede ajustar?",horarios,escrita,,64
+"Una pregunta, no me gusta mi horario, ¿se puede akustar?",horarios,aumentada,tecla_vecina,64
+¿Qué maestro me toca y a qué hora?,horarios,escrita,,65
+"oye, que maesro me toca y a que horz?",horarios,aumentada,sin_acentos+tecla_vecina+falta_letra,65
+¿El sábado hay clases?,horarios,escrita,,66
+"Holaa, ¿el sábado hay clases?",horarios,aumentada,sobra_letra,66
+"Trabajo en la mañana, ¿hay clases de noche?",horarios,escrita,,67
+"oye, trabaoj en la manana, hay clases de noche? por favor",horarios,aumentada,sin_acentos+letras_cambiadas,67
+Mi horario sale vacío,horarios,escrita,,68
+mi horario sale vacoi grrax,horarios,aumentada,sin_acentos+abreviatura+letras_cambiadas+sobra_letra,68
+¿Cuándo es el primer día de clases?,horarios,escrita,,69
+cuando es el primr dia de clase? por favor,horarios,aumentada,sin_acentos+falta_letra+falta_letra,69
+¿En qué edificio tomo mis clases?,horarios,escrita,,70
+"oye, en q edificio toomo mis clases? por fvor",horarios,aumentada,sin_acentos+abreviatura+sobra_letra+falta_letra,70
+Quiero saber a qué hora tengo laboratorio,horarios,escrita,,71
+"Oye, quiero saber a qué hoar tengo laboratorio",horarios,aumentada,letras_cambiadas,71
+¿Hay cambios de horario esta semana?,horarios,escrita,,72
+hay cambios de hrario eta semana?,horarios,aumentada,sin_acentos+falta_letra+falta_letra,72
+¿El calendario de clases ya está?,horarios,escrita,,73
+¿El calendario de cllases ya está? por favor,horarios,aumentada,sobra_letra,73
+Ocupo mi horario para el trabajo,horarios,escrita,,74
+"una pregunta, ocupo mi horaio para el trabajo por favor",horarios,aumentada,sin_acentos+falta_letra,74
+¿Dónde reviso las horas de mis materias?,horarios,escrita,,75
+dlnde reviso las horas de mis materias?,horarios,aumentada,sin_acentos+tecla_vecina,75
+Me cambiaron de salón y no sé a dónde,horarios,escrita,,76
+me cambaron de slon y no se a donde,horarios,aumentada,sin_acentos+falta_letra+falta_letra,76
+¿Qué hora es la clase de inglés?,horarios,escrita,,77
+¿Qué horra es la clase de inglés?,horarios,aumentada,sobra_letra,77
+Horarios del cuatrimestre,horarios,escrita,,78
+"disculpaa, horarios del cuatrimestre",horarios,aumentada,sin_acentos+sobra_letra,78
+¿Hay clases mixtas presenciales y virtuales?,horarios,escrita,,79
+"disculpa, hay clases mixtas presencialse y virtuales? graax",horarios,aumentada,sin_acentos+abreviatura+letras_cambiadas+sobra_letra,79
+Revisa mi horario por favor,horarios,escrita,,80
+revisa mi horario por faor gracias,horarios,aumentada,sin_acentos+falta_letra,80
+Ocupo un papel que diga que estudio aquí,constancias,escrita,,81
+"Una pregunta, ocuupo un ppael q diga q estudio aquí!!",constancias,aumentada,abreviatura+sobra_letra+letras_cambiadas,81
+Necesito comprobar que soy alumno,constancias,escrita,,82
+"una pregunta, neceito comprobar que soy alumno",constancias,aumentada,sin_acentos+falta_letra,82
+¿Me dan una carta de que estoy inscrito?,constancias,escrita,,83
+"hla, me dan una carta de que estoy inscrito? por favor",constancias,aumentada,sin_acentos+falta_letra,83
+Me piden una constancia en el trabajo,constancias,escrita,,84
+"discuulpa, me pideen una constancia en el trabajo",constancias,aumentada,sin_acentos+sobra_letra+sobra_letra,84
+Necesito constancia para el seguro social,constancias,escrita,,85
+"una pregunta, necesito constancia pa el segro social gracias",constancias,aumentada,sin_acentos+abreviatura+falta_letra,85
+Solicito constancia de alumno regular,constancias,escrita,,86
+solciito constancia de alumno regular!!,constancias,aumentada,sin_acentos+letras_cambiadas,86
+¿Cuánto cuesta una constancia con promedio?,constancias,escrita,,87
+"Oye, ¿ciánto cuesta una constancia con promedio? por favor",constancias,aumentada,tecla_vecina,87
+¿En cuántos días entregan la constancia?,constancias,escrita,,88
+"Una pregunta, ¿en cuántos días entreggan la constancia? por favor",constancias,aumentada,sobra_letra,88
+¿La constancia llega por correo o la recojo?,constancias,escrita,,89
+"Oye, ¿la constancka llega por correo o la recojo?",constancias,aumentada,tecla_vecina,89
+Quiero un documento oficial con mis calificaciones,constancias,escrita,,90
+"hla, kiero un documeento oficial con mis calificaciones",constancias,aumentada,sin_acentos+abreviatura+falta_letra+sobra_letra,90
+¿Cómo tramito un kárdex?,constancias,escrita,,91
+"una pregunta, coom tramito un kardez?",constancias,aumentada,sin_acentos+letras_cambiadas+tecla_vecina,91
+Necesito mi historial académico,constancias,escrita,,92
+"Disculpa, neceisto mi historial académico",constancias,aumentada,letras_cambiadas,92
+Me pide la beca de gobierno una constancia,constancias,escrita,,93
+"discuulpa, me pide la bcea de gobierno una constancia",constancias,aumentada,sin_acentos+letras_cambiadas+sobra_letra,93
+Constancia de estudios urgente,constancias,escrita,,94
+constancka de estudios urgente,constancias,aumentada,sin_acentos+tecla_vecina,94
+¿Puedo pedir la constancia en línea?,constancias,escrita,,95
+puwdo pedir la constancia en linea?!!,constancias,aumentada,sin_acentos+tecla_vecina,95
+¿La constancia lleva firma y sello?,constancias,escrita,,96
+"oye, la constancia lleva firma y selo?",constancias,aumentada,sin_acentos+falta_letra,96
+La embajada me pide comprobar que soy estudiante,constancias,escrita,,97
+"hola, la embajjada me pide comprobar que soy etsudiante",constancias,aumentada,sin_acentos+sobra_letra+letras_cambiadas,97
+Necesito un certificado parcial de estudios,constancias,escrita,,98
+"oye, necesito un certificado parcial de edtudios",constancias,aumentada,sin_acentos+tecla_vecina,98
+Quiero una carta de pasante,constancias,escrita,,99
+"Oye, quero una carta de pasante por fvaor",constancias,aumentada,falta_letra+letras_cambiadas,99
+¿Dónde solicito un comprobante de inscripción?,constancias,escrita,,100
+"Una pregunta, ¿dónde solicito un comprobatne de inscripción? grx",constancias,aumentada,abreviatura+falta_letra+letras_cambiadas,100
+Constancia,constancias,escrita,,101
+consttancia,constancias,aumentada,sin_acentos+sobra_letra,101
+Comprobante de que estudio,constancias,escrita,,102
+Comprobante de que esudio,constancias,aumentada,falta_letra,102
+Me pidieron en el banco una constancia escolar,constancias,escrita,,103
+"disculppa, me pidieron en el banco una constancia escolar xfa",constancias,aumentada,sin_acentos+abreviatura+sobra_letra,103
+¿Me hacen una constancia en inglés?,constancias,escrita,,104
+¿Me hacen una comstancia en inglés?!!,constancias,aumentada,tecla_vecina,104
+¿La constancia digital es válida?,constancias,escrita,,105
+la constancia digotal es valida?!!,constancias,aumentada,sin_acentos+tecla_vecina,105
+"Necesito dos constancias, ¿se puede?",constancias,escrita,,106
+"Una pregunra, necesito dos constancias, ¿se puede?!!",constancias,aumentada,tecla_vecina,106
+¿Qué datos lleva la constancia?,constancias,escrita,,107
+"hola, que datos lleva la constaancia?",constancias,aumentada,sin_acentos+sobra_letra,107
+"Ya pagué la constancia, ¿cuándo está?",constancias,escrita,,108
+"hola, ya pague la constancia, cuando esta? por faovr",constancias,aumentada,sin_acentos+letras_cambiadas,108
+Ocupo comprobar mi promedio,constancias,escrita,,109
+"discupla, ocupo comprobar mi promedio",constancias,aumentada,sin_acentos+letras_cambiadas,109
+Quiero una boleta oficial sellada,constancias,escrita,,110
+"oye, kiero una boleta oficial sellaa",constancias,aumentada,sin_acentos+abreviatura+falta_letra,110
+Necesito una carta para el transporte estudiantil,constancias,escrita,,111
+Necesito una carta para el transporte esutdiantil por favor,constancias,aumentada,letras_cambiadas,111
+¿Cómo pido una constancia de servicio social?,constancias,escrita,,112
+como pdio una constancia de servicio social? por favor,constancias,aumentada,sin_acentos+letras_cambiadas,112
+Me urge un documento que diga que soy estudiante,constancias,escrita,,113
+"Oye, me ure un documento que diga que soy estudiante por faor",constancias,aumentada,falta_letra+falta_letra,113
+¿Hay formato para pedir constancias?,constancias,escrita,,114
+¿Hay fomrato pa pedir constancias?,constancias,aumentada,abreviatura+letras_cambiadas,114
+Para mi credencial del transporte me piden constancia,constancias,escrita,,115
+Paa mi credencial del transporte me piden constancia,constancias,aumentada,falta_letra,115
+¿Cuánto tiempo es válida una constancia?,constancias,escrita,,116
+cuanto tiempo es valida una cinstancia? gracias,constancias,aumentada,sin_acentos+tecla_vecina,116
+¿Me expiden una carta con mi promedio general?,constancias,escrita,,117
+"Oye, ¿me expiden una carta con mi primedio general?",constancias,aumentada,tecla_vecina,117
+¿Mi constancia ya está lista?,constancias,escrita,,118
+¿Mi constancia ya está lissta? gracias,constancias,aumentada,sobra_letra,118
+Necesito acreditar que estoy cursando el semestre,constancias,escrita,,119
+"Discula, necesito acreditar que estoy cursando el semestre",constancias,aumentada,falta_letra,119
+Quiero tramitar un certificado de estudios,constancias,escrita,,120
+kiero tramitar un cretificado de estudios,constancias,aumentada,sin_acentos+abreviatura+letras_cambiadas,120
+¿Qué apoyos hay para estudiantes?,becas,escrita,,121
+"Hola, ¿qué apotos hay para estudiantes?",becas,aumentada,tecla_vecina,121
+¿Dan descuento por buen promedio?,becas,escrita,,122
+dan descuento por bjen promedio? xfa,becas,aumentada,sin_acentos+abreviatura+tecla_vecina,122
+"No me alcanza para pagar, ¿hay ayuda?",becas,escrita,,123
+"No me alcanza para pagat, ¿hay ayuda? por favor",becas,aumentada,tecla_vecina,123
+Quiero aplicar a una beca,becas,escrita,,124
+"Una pregunta, quiero apllicar a una beca gracias",becas,aumentada,sobra_letra,124
+¿Hay beca deportiva?,becas,escrita,,125
+"una pregunta, hay brca deportiva? xfa",becas,aumentada,sin_acentos+abreviatura+tecla_vecina,125
+¿Existe beca por excelencia académica?,becas,escrita,,126
+"discupla, existe beca por excelencia academica?",becas,aumentada,sin_acentos+letras_cambiadas,126
+¿Qué tengo que entregar para concursar por una beca?,becas,escrita,,127
+"una pregunta, que tengo que entregar para concursar por una bec?a por favor",becas,aumentada,sin_acentos+letras_cambiadas,127
+"Mi promedio bajó, ¿pierdo la beca?",becas,escrita,,128
+"mi promeedio bajo, pierdo la beca?",becas,aumentada,sin_acentos+sobra_letra,128
+¿Cuándo se renueva la beca?,becas,escrita,,129
+"hola, cuando se renueva la beda?",becas,aumentada,sin_acentos+tecla_vecina,129
+¿Cuánto porcentaje cubre la beca?,becas,escrita,,130
+"una pregunta, cuanot porcentaje cubre la beca? por faovr",becas,aumentada,sin_acentos+letras_cambiadas+letras_cambiadas,130
+Becas,becas,escrita,,131
+"disculpa, bexas",becas,aumentada,sin_acentos+tecla_vecina,131
+Apoyo financiero,becas,escrita,,132
+Appoyo financiero!!!,becas,aumentada,sobra_letra+sobra_letra,132
+¿Tienen becas para hijos de trabajadores?,becas,escrita,,133
+"Disculpa, ¿tienen becas para hiijos de trabajadores?!!",becas,aumentada,sobra_letra,133
+¿Hay financiamiento educativo?,becas,escrita,,134
+"oye, hay fiinanciamiento educativo?!!",becas,aumentada,sin_acentos+sobra_letra,134
+¿Dónde reviso si me dieron la beca?,becas,escrita,,135
+"oye, donde revisso si me dieron la beca?",becas,aumentada,sin_acentos+sobra_letra,135
+"Ya mandé mi solicitud de beca, ¿cuándo responden?",becas,escrita,,136
+"ya mande mi solicitud de beca, cjando responden?",becas,aumentada,sin_acentos+tecla_vecina,136
+¿Puedo tener dos becas al mismo tiempo?,becas,escrita,,137
+¿Pyedo tener dos becas al mismo tiiempo?,becas,aumentada,sobra_letra+tecla_vecina,137
+¿La beca cubre la inscripción?,becas,escrita,,138
+"Disculpa, ¿la beca cubre la inscrpición?!!",becas,aumentada,letras_cambiadas,138
+Me suspendieron el apoyo económico,becas,escrita,,139
+"Una pregunta, me suspendieron el aoyo económico!!",becas,aumentada,falta_letra,139
+"Perdí mi beca por reprobar, ¿la recupero?",becas,escrita,,140
+"Disculpa, perdí mi beca por reprobar, ¿la recuepro?",becas,aumentada,letras_cambiadas,140
+¿Hay becas de transporte o alimentación?,becas,escrita,,141
+"Dicsulpa, ¿hay becas de transporte o alimentación?",becas,aumentada,letras_cambiadas,141
+"Soy de bajos recursos, ¿me pueden apoyar?",becas,escrita,,142
+"Oye, soy de bajos recursos, ¿me pueden apyar?",becas,aumentada,falta_letra,142
+¿Qué requisitos hay para mantener la beca?,becas,escrita,,143
+que requisitos hay para mantener la beca? graciss,becas,aumentada,sin_acentos+tecla_vecina,143
+¿Hay becas para posgrado?,becas,escrita,,144
+"Disculpa, ¿hay becas paa posgrado?!!",becas,aumentada,falta_letra,144
+Me interesa una beca socioeconómica,becas,escrita,,145
+"disculpa, me inyeresa una beca socioeconomica",becas,aumentada,sin_acentos+tecla_vecina,145
+¿Cuándo publican los resultados de becas?,becas,escrita,,146
+"hola, cuando pulican los resultados de becas? geacias",becas,aumentada,sin_acentos+tecla_vecina+falta_letra,146
+Quiero un descuento en la colegiatura por mis calificaciones,becas,escrita,,147
+"disculpa, quieor un descuento en la colegiatura por mis calificaciones!!",becas,aumentada,sin_acentos+letras_cambiadas,147
+¿Aceptan becas del gobierno?,becas,escrita,,148
+"disculpa, aceptna bcas del gobierno?!!",becas,aumentada,sin_acentos+falta_letra+letras_cambiadas,148
+¿Quién autoriza las becas?,becas,escrita,,149
+"oye, quien autoriza las becas? garx",becas,aumentada,sin_acentos+abreviatura+letras_cambiadas,149
+Ocupo un apoyo para seguir estudiando,becas,escrita,,150
+Ocupo un apoo para seguir estudiando,becas,aumentada,falta_letra,150
+¿Puedo pedir beca siendo de primer semestre?,becas,escrita,,151
+"Oye, ¿puedo pedir becca siendo de prmier semestre?",becas,aumentada,sobra_letra+letras_cambiadas,151
+¿Hay beca por ser madre soltera?,becas,escrita,,152
+hay bwca por ser madre soltera?,becas,aumentada,sin_acentos+tecla_vecina,152
+Renovación de beca,becas,escrita,,153
+renovacion de beeca gracias,becas,aumentada,sin_acentos+sobra_letra,153
+¿Hasta cuándo puedo solicitar la beca?,becas,escrita,,154
+"hola, hasta cuando puedo solicitar la beeca? grax",becas,aumentada,sin_acentos+abreviatura+sobra_letra,154
+¿Hay estudio socioeconómico para la beca?,becas,escrita,,155
+"una prrgunta, hay estudio socioeconomico paar la beca? gracias",becas,aumentada,sin_acentos+letras_cambiadas+tecla_vecina,155
+Me gustaría saber si califico para beca,becas,escrita,,156
+me gustaria saber si clifico pa beca!,becas,aumentada,sin_acentos+abreviatura+falta_letra+falta_letra,156
+¿Cuánto promedio necesito para conservar mi beca?,becas,escrita,,157
+¿Cuánto promedio necesito para cnoservar mi beca?!!,becas,aumentada,letras_cambiadas,157
+Información sobre becas y descuentos,becas,escrita,,158
+Información sobre beecas y descuentos,becas,aumentada,sobra_letra,158
+¿Existe la beca de talento?,becas,escrita,,159
+existe la beac de talento? graciqs,becas,aumentada,sin_acentos+tecla_vecina+letras_cambiadas,159
+"Me quitaron el descuento, ¿por qué?",becas,escrita,,160
+"Diaculpa, me quitaron el dedcuento, ¿por qué?",becas,aumentada,tecla_vecina+tecla_vecina,160
+¿La biblioteca cierra tarde entre semana?,biblioteca,escrita,,161
+¿La bivlioteca cierra tarde entre semana?,biblioteca,aumentada,tecla_vecina,161
+Quiero sacar un libro prestado,biblioteca,escrita,,162
+"Hloa, quiero sacar un libro prestado grqx",biblioteca,aumentada,abreviatura+tecla_vecina+letras_cambiadas,162
+¿Cuántos libros me prestan a la vez?,biblioteca,escrita,,163
+cuanros lbiros me prestan a la vez?,biblioteca,aumentada,sin_acentos+tecla_vecina+letras_cambiadas,163
+¿Por cuántos días prestan un libro?,biblioteca,escrita,,164
+por cuantos dias prewtan un libro?,biblioteca,aumentada,sin_acentos+tecla_vecina,164
+Se me pasó la fecha de entrega del libro,biblioteca,escrita,,165
+se me paaso la fecha de entrega del libto gracias,biblioteca,aumentada,sin_acentos+sobra_letra+tecla_vecina,165
+¿Cuánto es la multa por entregar tarde?,biblioteca,escrita,,166
+"oye, cuatno es la multa por entrdgar tarde?!!",biblioteca,aumentada,sin_acentos+letras_cambiadas+tecla_vecina,166
+Extravié un libro que pedí prestado,biblioteca,escrita,,167
+Extravié un libro que pecí prestado,biblioteca,aumentada,tecla_vecina,167
+¿Cómo repongo un libro perdido?,biblioteca,escrita,,168
+"Una pregunta, ¿cóom repnogo un libro perdido?",biblioteca,aumentada,letras_cambiadas+letras_cambiadas,168
+¿Puedo extender mi préstamo?,biblioteca,escrita,,169
+"oye, puedo extenddr mi prestamo?",biblioteca,aumentada,sin_acentos+tecla_vecina,169
+Renovar libro,biblioteca,escrita,,170
+rnovar lbro,biblioteca,aumentada,sin_acentos+falta_letra+falta_letra,170
+¿Tienen el libro de Cálculo de Stewart?,biblioteca,escrita,,171
+¿Tienen el lirbo de Cálculo de Stewart? por favor,biblioteca,aumentada,letras_cambiadas,171
+¿Cómo busco libros en el catálogo?,biblioteca,escrita,,172
+"Discupa, ¿cómo busoc libros en el catálogo? gracias",biblioteca,aumentada,falta_letra+letras_cambiadas,172
+¿Hay biblioteca digital?,biblioteca,escrita,,173
+"Hola, ¿hay biblioteca digital? por faor",biblioteca,aumentada,falta_letra,173
+¿Tienen acceso a bases de datos científicas?,biblioteca,escrita,,174
+"disculpa, tinen acceso a bases de daots cientificas?",biblioteca,aumentada,sin_acentos+falta_letra+letras_cambiadas,174
+¿Puedo estudiar en la biblioteca?,biblioteca,escrita,,175
+"Una prgunta, ¿puedo esudiar en la biblioteca?",biblioteca,aumentada,falta_letra+falta_letra,175
+¿Hay cubículos para estudiar en equipo?,biblioteca,escrita,,176
+"una pregunta, hay cubiculos para esutdiar en equipo?",biblioteca,aumentada,sin_acentos+letras_cambiadas,176
+¿La biblioteca abre en sábado?,biblioteca,escrita,,177
+"Hols, ¿la biblioteca abre en sábado?",biblioteca,aumentada,tecla_vecina,177
+¿Cómo llego al acervo de libros?,biblioteca,escrita,,178
+como lleo al acervo de libros? xfa,biblioteca,aumentada,sin_acentos+abreviatura+falta_letra,178
+Biblioteca,biblioteca,escrita,,179
+"oye, bibliioteca",biblioteca,aumentada,sin_acentos+sobra_letra,179
+Préstamo de libros,biblioteca,escrita,,180
+"una pregunta, prestaom de libros gracias",biblioteca,aumentada,sin_acentos+letras_cambiadas,180
+¿Prestan laptops en la biblioteca?,biblioteca,escrita,,181
+"una preegunta, prstan laptops en la biblioteca?",biblioteca,aumentada,sin_acentos+sobra_letra+falta_letra,181
+¿Puedo apartar un libro?,biblioteca,escrita,,182
+"hola, pueo apartar un libro? xfa",biblioteca,aumentada,sin_acentos+abreviatura+falta_letra,182
+Quiero devolver un libro,biblioteca,escrita,,183
+"hoal, quiero devolver un libro",biblioteca,aumentada,sin_acentos+letras_cambiadas,183
+¿Necesito credencial para el préstamo?,biblioteca,escrita,,184
+¿Necesiito credencial paar el préstamo?!!,biblioteca,aumentada,letras_cambiadas+sobra_letra,184
+¿Tienen libros electrónicos?,biblioteca,escrita,,185
+"Disculpa, ¿tiienen librso electrónicos?",biblioteca,aumentada,letras_cambiadas+sobra_letra,185
+"Dañé un libro, ¿qué hago?",biblioteca,escrita,,186
+"Discculpa, dalé un libro, ¿qué hago?",biblioteca,aumentada,sobra_letra+tecla_vecina,186
+¿Hay préstamo entre bibliotecas?,biblioteca,escrita,,187
+¿Hay préstamo entre bibliitecas? por favvor,biblioteca,aumentada,tecla_vecina+sobra_letra,187
+¿Cuál es el reglamento de la biblioteca?,biblioteca,escrita,,188
+"Disculpa, ¿ucál es el reglamento de la biblioteca?",biblioteca,aumentada,letras_cambiadas,188
+Tengo un adeudo en biblioteca,biblioteca,escrita,,189
+"Hola, tngo un adeudo en biblioteca",biblioteca,aumentada,falta_letra,189
+¿Puedo llevarme revistas?,biblioteca,escrita,,190
+"Una pregunta, ¿puedo llevarme revisats?!!",biblioteca,aumentada,letras_cambiadas,190
+¿Hay tesis en la biblioteca?,biblioteca,escrita,,191
+"hola, hay tesis en la biblioteca? por favr",biblioteca,aumentada,sin_acentos+falta_letra,191
+¿Cómo entro al repositorio digital?,biblioteca,escrita,,192
+"oye, como enttro al repoitorio digital?!!",biblioteca,aumentada,sin_acentos+falta_letra+sobra_letra,192
+¿La biblioteca tiene impresoras?,biblioteca,escrita,,193
+"Oye, ¿la bibliooteca tiene impresoras? xfa",biblioteca,aumentada,abreviatura+sobra_letra,193
+Busco un libro para mi clase,biblioteca,escrita,,194
+Busco un libro pqra mi clase,biblioteca,aumentada,tecla_vecina,194
+¿Hasta qué hora puedo quedarme en la biblioteca?,biblioteca,escrita,,195
+hasta que hoora puedo quedarme en la biblioetca?!!,biblioteca,aumentada,sin_acentos+sobra_letra+letras_cambiadas,195
+¿Me pueden ayudar a encontrar bibliografía?,biblioteca,escrita,,196
+¿Me pueedn ayudar a encotnrar bibliografía? xfa,biblioteca,aumentada,abreviatura+letras_cambiadas+letras_cambiadas,196
+Quiero renovar en línea mi préstamo,biblioteca,escrita,,197
+"Disculpa, quiero renovar en línea mi péstamo",biblioteca,aumentada,falta_letra,197
+¿Hay sala de cómputo en la biblioteca?,biblioteca,escrita,,198
+"Oye, ¿hay saal de cómptuo en la biblioteca?",biblioteca,aumentada,letras_cambiadas+letras_cambiadas,198
+Me cobraron una multa de biblioteca,biblioteca,escrita,,199
+"oye, me cobrraron una multa de biblioteca",biblioteca,aumentada,sin_acentos+sobra_letra,199
+¿El préstamo de libros es gratis?,biblioteca,escrita,,200
+"una pregunta, el prestamo de libroos es gratis? grax",biblioteca,aumentada,sin_acentos+abreviatura+sobra_letra,200
+¿Dónde quedan las oficinas de Servicios Escolares?,control_escolar,escrita,,201
+"una preguhta, donde quedan las oficinas de servicios escolafes?",control_escolar,aumentada,sin_acentos+tecla_vecina+tecla_vecina,201
+¿Cómo contacto a Control Escolar?,control_escolar,escrita,,202
+"Oye, ¿cómo contacto a Control Escola?r xfa",control_escolar,aumentada,abreviatura+letras_cambiadas,202
+Pásame el email de la oficina de escolares,control_escolar,escrita,,203
+Pásame el emaail de la oficina de escolares,control_escolar,aumentada,sobra_letra,203
+¿Escolares atiende en la tarde?,control_escolar,escrita,,204
+escolares atieende en la tarde? xfa,control_escolar,aumentada,sin_acentos+abreviatura+sobra_letra,204
+Quiero ir a la ventanilla de escolares,control_escolar,escrita,,205
+"oye, kero ir a la ventanilña de escolares",control_escolar,aumentada,sin_acentos+abreviatura+tecla_vecina+falta_letra,205
+¿Control Escolar abre los sábados?,control_escolar,escrita,,206
+"una preguunta, control escolar abre los sabados?",control_escolar,aumentada,sin_acentos+sobra_letra,206
+Necesito una cita con Servicios Escolares,control_escolar,escrita,,207
+"dissculpa, necesito una cita con servicios escolares grax",control_escolar,aumentada,sin_acentos+abreviatura+sobra_letra,207
+¿Con quién hablo en escolares?,control_escolar,escrita,,208
+"disculpa, con quien haablo en escilares?!!",control_escolar,aumentada,sin_acentos+tecla_vecina+sobra_letra,208
+¿En qué edificio está Control Escolar?,control_escolar,escrita,,209
+"una pregunta, en q edificio esta cpntrol escolar?",control_escolar,aumentada,sin_acentos+abreviatura+tecla_vecina,209
+Teléfono de Control Escolar,control_escolar,escrita,,210
+"Hola, teléfono de Conntrol Escolar",control_escolar,aumentada,sobra_letra,210
+Servicios Escolares,control_escolar,escrita,,211
+servixios escolarees,control_escolar,aumentada,sin_acentos+tecla_vecina+sobra_letra,211
+Control Escolar,control_escolar,escrita,,212
+"Disculpa, control Escoalr!!",control_escolar,aumentada,letras_cambiadas,212
+¿Escolares atiende por WhatsApp?,control_escolar,escrita,,213
+"oye, esvolares atiende por whatsapp? xfa",control_escolar,aumentada,sin_acentos+abreviatura+tecla_vecina,213
+No me contestan en Control Escolar,control_escolar,escrita,,214
+No me contestqn en Control Escolar,control_escolar,aumentada,tecla_vecina,214
+¿Quién es el responsable de Control Escolar?,control_escolar,escrita,,215
+"oye, quien es el rsponsable de control escolar?",control_escolar,aumentada,sin_acentos+falta_letra,215
+¿Hay extensión telefónica de escolares?,control_escolar,escrita,,216
+"Holaa, ¿hay extesión telefónica de escolares?!!",control_escolar,aumentada,sobra_letra+falta_letra,216
+¿Puedo mandar mis dudas a Servicios Escolares por correo?,control_escolar,escrita,,217
+puedo mandar mis dudas a servicios esclares por coorreo?!!,control_escolar,aumentada,sin_acentos+sobra_letra+falta_letra,217
+¿A qué hora cierra la ventanilla?,control_escolar,escrita,,218
+"una pregunta, a que hora cierra la ventanilla? gacias",control_escolar,aumentada,sin_acentos+falta_letra,218
+Quiero hablar con alguien de escolares,control_escolar,escrita,,219
+Quiero hblar con alguien de escolares gracias,control_escolar,aumentada,falta_letra,219
+¿Dónde hago trámites escolares en persona?,control_escolar,escrita,,220
+"Una pregunta, ¿dónde hago tráites escolares en persona?",control_escolar,aumentada,falta_letra,220
+¿Control Escolar atiende en vacaciones?,control_escolar,escrita,,221
+control escolar aitende en vacaciiones?,control_escolar,aumentada,sin_acentos+letras_cambiadas+sobra_letra,221
+"Me dijeron que vaya a escolares, ¿dónde es?",control_escolar,escrita,,222
+"me dijeron q vaya a escolares, domde es? por favor",control_escolar,aumentada,sin_acentos+abreviatura+tecla_vecina,222
+¿Cuál es la oficina de registro escolar?,control_escolar,escrita,,223
+cual es la oficina de reigstro escolar?,control_escolar,aumentada,sin_acentos+letras_cambiadas,223
+¿Hay atención en línea de Servicios Escolares?,control_escolar,escrita,,224
+¿Hay atención en línea de Servicios Escolares? grracias,control_escolar,aumentada,sobra_letra,224
+Necesito que Control Escolar corrija mis datos,control_escolar,escrita,,225
+"hola, necesito que contrll escolar corrija mis datos por favor",control_escolar,aumentada,sin_acentos+tecla_vecina,225
+Mi nombre está mal escrito en el sistema,control_escolar,escrita,,226
+"Oye, mi nombfe está mal escrito en el sisrema por favor",control_escolar,aumentada,tecla_vecina+tecla_vecina,226
+¿Quién corrige mi CURP en el expediente?,control_escolar,escrita,,227
+"oye, quien corrige mi crup en el expeidente? grax",control_escolar,aumentada,sin_acentos+abreviatura+letras_cambiadas+letras_cambiadas,227
+¿Escolares tiene página web?,control_escolar,escrita,,228
+¿Escolares toene págian web?,control_escolar,aumentada,letras_cambiadas+tecla_vecina,228
+¿Cómo levanto un ticket con Servicios Escolares?,control_escolar,escrita,,229
+como levsnto un ticket con servicios escolares?,control_escolar,aumentada,sin_acentos+tecla_vecina,229
+Ubicación de Control Escolar,control_escolar,escrita,,230
+Ubicación de Control Escolar gax,control_escolar,aumentada,abreviatura+falta_letra,230
+¿Atienden en Control Escolar a la hora de la comida?,control_escolar,escrita,,231
+"hola, ateinden en control escolar a la hota de la comida?",control_escolar,aumentada,sin_acentos+tecla_vecina+letras_cambiadas,231
+Contacto de escolares,control_escolar,escrita,,232
+"oye, contacto de escoñares",control_escolar,aumentada,sin_acentos+tecla_vecina,232
+¿Hay que sacar turno en escolares?,control_escolar,escrita,,233
+¿Hay q sacaar turno en escoolares?!!,control_escolar,aumentada,abreviatura+sobra_letra+sobra_letra,233
+Quiero entregar un documento en escolares,control_escolar,escrita,,234
+"hola, kero entregar un documento en escllares",control_escolar,aumentada,sin_acentos+abreviatura+falta_letra+tecla_vecina,234
+¿Servicios Escolares está en planta baja?,control_escolar,escrita,,235
+sercicios escolares esta en palnta baja?,control_escolar,aumentada,sin_acentos+letras_cambiadas+tecla_vecina,235
+¿Puedo ir sin cita a Control Escolar?,control_escolar,escrita,,236
+"una preunta, puedo ir sin cita a conttrol escolar?!!",control_escolar,aumentada,sin_acentos+falta_letra+sobra_letra,236
+Necesito la dirección de Servicios Escolares,control_escolar,escrita,,237
+necesito la direccoon de servicios escolares,control_escolar,aumentada,sin_acentos+tecla_vecina,237
+¿Cuál es el horario de la ventanilla de escolares?,control_escolar,escrita,,238
+"Una preguta, ¿cuál es el horario de la ventanilla de escolares?",control_escolar,aumentada,falta_letra,238
+Quiero una aclaración con Control Escolar,control_escolar,escrita,,239
+"Una pregunya, quiero una aclaración con Control Escolar",control_escolar,aumentada,tecla_vecina,239
+Información de contacto de la oficina escolar,control_escolar,escrita,,240
+Ifnormación de contacto de la ofiicna escolar,control_escolar,aumentada,letras_cambiadas+letras_cambiadas,240
+¿En qué me puedes ayudar?,ayuda,escrita,,241
+¿En qué me puedes aydar?,ayuda,aumentada,falta_letra,241
+¿Qué temas manejas?,ayuda,escrita,,242
+q temas manejs?,ayuda,aumentada,sin_acentos+abreviatura+falta_letra,242
+¿Qué sabes hacer?,ayuda,escrita,,243
+q sabbes hacer?,ayuda,aumentada,sin_acentos+abreviatura+sobra_letra,243
+Muéstrame las opciones,ayuda,escrita,,244
+Muéstrrame las opcoones,ayuda,aumentada,sobra_letra+tecla_vecina,244
+¿Para qué sirves?,ayuda,escrita,,245
+¿Para qué sivres?,ayuda,aumentada,letras_cambiadas,245
+¿Qué cosas puedo preguntarte?,ayuda,escrita,,246
+q coss puedo preguntarte?,ayuda,aumentada,sin_acentos+abreviatura+falta_letra,246
+Opciones,ayuda,escrita,,247
+opcioens,ayuda,aumentada,sin_acentos+letras_cambiadas,247
+Ayúdame,ayuda,escrita,,248
+aydame,ayuda,aumentada,sin_acentos+falta_letra,248
+No sé por dónde empezar,ayuda,escrita,,249
+no se por donde empezra,ayuda,aumentada,sin_acentos+letras_cambiadas,249
+¿Cómo funciona este chat?,ayuda,escrita,,250
+como fubciona este chat?,ayuda,aumentada,sin_acentos+tecla_vecina,250
+Dame el menú,ayuda,escrita,,251
+Dmae el menú,ayuda,aumentada,letras_cambiadas,251
+Lista de temas,ayuda,escrita,,252
+Lista de twmas,ayuda,aumentada,tecla_vecina,252
+¿Qué tipo de preguntas respondes?,ayuda,escrita,,253
+¿Qué tio de preguntaas respondes?,ayuda,aumentada,falta_letra+sobra_letra,253
+Estoy perdido,ayuda,escrita,,254
+esty perdido,ayuda,aumentada,sin_acentos+falta_letra,254
+¿Me explicas qué haces?,ayuda,escrita,,255
+me exlicas que haces?,ayuda,aumentada,sin_acentos+falta_letra,255
+¿Qué puedo consultar aquí?,ayuda,escrita,,256
+que puedo consultar aqyi?,ayuda,aumentada,sin_acentos+tecla_vecina,256
+Necesito orientación,ayuda,escrita,,257
+necesito oientacion,ayuda,aumentada,sin_acentos+falta_letra,257
+Instrucciones,ayuda,escrita,,258
+Instruccilnes,ayuda,aumentada,tecla_vecina,258
+¿Eres un bot?,ayuda,escrita,,259
+¿rEes un bot?,ayuda,aumentada,letras_cambiadas,259
+¿Cómo te uso?,ayuda,escrita,,260
+clmo te uso?,ayuda,aumentada,sin_acentos+tecla_vecina,260
+Help,ayuda,escrita,,261
+Heelp,ayuda,aumentada,sobra_letra,261
+Ver opciones,ayuda,escrita,,262
+ver ociones,ayuda,aumentada,sin_acentos+falta_letra,262
+¿Qué información tienes?,ayuda,escrita,,263
+que infromacion toenes?,ayuda,aumentada,sin_acentos+tecla_vecina+letras_cambiadas,263
+Quiero ver todo lo que ofreces,ayuda,escrita,,264
+Quiero ver tldo lo q ofrecces,ayuda,aumentada,abreviatura+tecla_vecina+sobra_letra,264
+Tengo una duda pero no sé cómo preguntarla,ayuda,escrita,,265
+tengo una duda pero no se cmo preguntarla,ayuda,aumentada,sin_acentos+falta_letra,265
+¿De qué me puedes informar?,ayuda,escrita,,266
+de q me puedes informa?,ayuda,aumentada,sin_acentos+abreviatura+falta_letra,266
+Mostrar ayuda,ayuda,escrita,,267
+Mostrar ayuad,ayuda,aumentada,letras_cambiadas,267
+¿Qué servicios das?,ayuda,escrita,,268
+¿Qué servicoos das?,ayuda,aumentada,tecla_vecina,268
+Menú principal,ayuda,escrita,,269
+menu pruncipal,ayuda,aumentada,sin_acentos+tecla_vecina,269
+¿Me guías?,ayuda,escrita,,270
+me gjias?,ayuda,aumentada,sin_acentos+tecla_vecina,270
+No entiendo cómo usar esto,ayuda,escrita,,271
+No entiendo cómo uwar exto,ayuda,aumentada,tecla_vecina+tecla_vecina,271
+¿Qué preguntas frecuentes tienes?,ayuda,escrita,,272
+q preguntas frecuetnes tienes?,ayuda,aumentada,sin_acentos+abreviatura+letras_cambiadas,272
+Enséñame qué puedes hacer,ayuda,escrita,,273
+ensehame que puedse hacer,ayuda,aumentada,sin_acentos+letras_cambiadas+tecla_vecina,273
+¿Cuáles son tus funciones?,ayuda,escrita,,274
+cuales son tus funcinoes?,ayuda,aumentada,sin_acentos+letras_cambiadas,274
+Inicio,ayuda,escrita,,275
+Iniicio,ayuda,aumentada,sobra_letra,275
+¿Qué hago aquí?,ayuda,escrita,,276
+que hago aquii?,ayuda,aumentada,sin_acentos+sobra_letra,276
+Orientación,ayuda,escrita,,277
+orietnacion,ayuda,aumentada,sin_acentos+letras_cambiadas,277
+Necesito ayuda con algo,ayuda,escrita,,278
+neesito aydua con algo,ayuda,aumentada,sin_acentos+letras_cambiadas+falta_letra,278
+¿Tienes un listado de trámites?,ayuda,escrita,,279
+tiebes un listado de tramites?,ayuda,aumentada,sin_acentos+tecla_vecina,279
+Ayuda por favor,ayuda,escrita,,280
+ayuca xfa,ayuda,aumentada,sin_acentos+abreviatura+tecla_vecina,280
+Hola,saludo,escrita,,281
+Hoola,saludo,aumentada,sobra_letra,281
+"Buen día, OrientaBot",saludo,escrita,,282
+"buuen dia, orienatbot",saludo,aumentada,sin_acentos+sobra_letra+letras_cambiadas,282
+Holi,saludo,escrita,,283
+holli,saludo,aumentada,sin_acentos+sobra_letra,283
+Holaa,saludo,escrita,,284
+Holsa,saludo,aumentada,tecla_vecina,284
+Buen día,saludo,escrita,,285
+Bun día,saludo,aumentada,falta_letra,285
+Buenos días,saludo,escrita,,286
+buenos diias,saludo,aumentada,sin_acentos+sobra_letra,286
+Buenas,saludo,escrita,,287
+bueenas,saludo,aumentada,sin_acentos+sobra_letra,287
+Buenas tardes,saludo,escrita,,288
+buenas tareds,saludo,aumentada,sin_acentos+letras_cambiadas,288
+Buenas noches,saludo,escrita,,289
+Bienas noches,saludo,aumentada,tecla_vecina,289
+Qué tal,saludo,escrita,,290
+que tal,saludo,aumentada,sin_acentos,290
+"Saludos, ¿cómo va todo?",saludo,escrita,,291
+"Saludos, ¿cómo va todoo?",saludo,aumentada,sobra_letra,291
+Saludos,saludo,escrita,,292
+salusos,saludo,aumentada,sin_acentos+tecla_vecina,292
+"Hola, ¿cómo estás?",saludo,escrita,,293
+"hola, como esta?s",saludo,aumentada,sin_acentos+letras_cambiadas,293
+Hola bot,saludo,escrita,,294
+Hoa bot,saludo,aumentada,falta_letra,294
+"Hey, hola",saludo,escrita,,295
+"Hey, hoa",saludo,aumentada,falta_letra,295
+"Hola, ¿todo bien?",saludo,escrita,,296
+"hola, todo bken?",saludo,aumentada,sin_acentos+tecla_vecina,296
+¿Qué onda?,saludo,escrita,,297
+¿Qué ond?a,saludo,aumentada,letras_cambiadas,297
+Hi,saludo,escrita,,298
+hi,saludo,aumentada,sin_acentos,298
+Hello,saludo,escrita,,299
+helño,saludo,aumentada,sin_acentos+tecla_vecina,299
+"Hola, buenas tardes",saludo,escrita,,300
+"hpla, benas tardes",saludo,aumentada,sin_acentos+tecla_vecina+falta_letra,300
+"Hola, buenas noches",saludo,escrita,,301
+"hola, buenas ncohes",saludo,aumentada,sin_acentos+letras_cambiadas,301
+Muy buenos días,saludo,escrita,,302
+muy beunos diias,saludo,aumentada,sin_acentos+sobra_letra+letras_cambiadas,302
+"Hola, ¿hay alguien?",saludo,escrita,,303
+"hila, hay alguien?",saludo,aumentada,sin_acentos+tecla_vecina,303
+¿Hay alguien ahí?,saludo,escrita,,304
+¿Hay añguien ahí?,saludo,aumentada,tecla_vecina,304
+Saludos cordiales,saludo,escrita,,305
+sludos cordiales,saludo,aumentada,sin_acentos+falta_letra,305
+"Hola, qué gusto",saludo,escrita,,306
+"Hoola, qué gustto",saludo,aumentada,sobra_letra+sobra_letra,306
+"Buen día, ¿cómo estás?",saludo,escrita,,307
+"buen dia, como esstas?",saludo,aumentada,sin_acentos+sobra_letra,307
+Hola de nuevo,saludo,escrita,,308
+hloa de nuevo,saludo,aumentada,sin_acentos+letras_cambiadas,308
+Ey,saludo,escrita,,309
+ey,saludo,aumentada,sin_acentos,309
+Holis,saludo,escrita,,310
+hoolis,saludo,aumentada,sin_acentos+sobra_letra,310
+"Buenas, ¿qué tal?",saludo,escrita,,311
+"Buenaas, ¿qué tal?",saludo,aumentada,sobra_letra,311
+Hola OrientaBot,saludo,escrita,,312
+hla orientabot,saludo,aumentada,sin_acentos+falta_letra,312
+"Hola, ¿me atiendes?",saludo,escrita,,313
+"hola, me atienes?",saludo,aumentada,sin_acentos+falta_letra,313
+"Buenas tardes, ¿cómo le va?",saludo,escrita,,314
+"buenas tardws, como le va?",saludo,aumentada,sin_acentos+tecla_vecina,314
+Qué hubo,saludo,escrita,,315
+que huob,saludo,aumentada,sin_acentos+letras_cambiadas,315
+Quiubo,saludo,escrita,,316
+quiibo,saludo,aumentada,sin_acentos+tecla_vecina,316
+"Hola, soy alumno nuevo",saludo,escrita,,317
+"Hla, soy alumno nuevo",saludo,aumentada,falta_letra,317
+"Hola, buen día a todos",saludo,escrita,,318
+"hola, beun dia a toos",saludo,aumentada,sin_acentos+letras_cambiadas+falta_letra,318
+Saludos desde Monterrey,saludo,escrita,,319
+saludso desde montterrey,saludo,aumentada,sin_acentos+sobra_letra+letras_cambiadas,319
+"Hola, ¿qué tal tu día?",saludo,escrita,,320
+"holaa, que tal tu dia?",saludo,aumentada,sin_acentos+sobra_letra,320
+Gracias,agradecimiento,escrita,,321
+garx,agradecimiento,aumentada,sin_acentos+abreviatura+letras_cambiadas,321
+Mil gracias,agradecimiento,escrita,,322
+Mil graax,agradecimiento,aumentada,abreviatura+sobra_letra,322
+Muchísimas gracias,agradecimiento,escrita,,323
+muchisimas grracias,agradecimiento,aumentada,sin_acentos+sobra_letra,323
+Te agradezco,agradecimiento,escrita,,324
+Te ageadezco,agradecimiento,aumentada,tecla_vecina,324
+Gracias por la ayuda,agradecimiento,escrita,,325
+garx por la auda,agradecimiento,aumentada,sin_acentos+abreviatura+falta_letra+letras_cambiadas,325
+"Gracias, me sirvió",agradecimiento,escrita,,326
+"gracias, me sirvvio",agradecimiento,aumentada,sin_acentos+sobra_letra,326
+"Excelente, gracias",agradecimiento,escrita,,327
+"Excrlente, graccias",agradecimiento,aumentada,tecla_vecina+sobra_letra,327
+"Perfecto, gracias",agradecimiento,escrita,,328
+"perfectoo, gracias",agradecimiento,aumentada,sin_acentos+sobra_letra,328
+Muy amable,agradecimiento,escrita,,329
+muy aable,agradecimiento,aumentada,sin_acentos+falta_letra,329
+"Qué amable, gracias",agradecimiento,escrita,,330
+"Qué aamble, gracais",agradecimiento,aumentada,letras_cambiadas+letras_cambiadas,330
+Thanks,agradecimiento,escrita,,331
+Thakns,agradecimiento,aumentada,letras_cambiadas,331
+Thank you,agradecimiento,escrita,,332
+thnk you,agradecimiento,aumentada,sin_acentos+falta_letra,332
+Gracias por tu tiempo,agradecimiento,escrita,,333
+Gtacias por tu teimpo,agradecimiento,aumentada,letras_cambiadas+tecla_vecina,333
+Te lo agradezco mucho,agradecimiento,escrita,,334
+te lo agradezzco mucoh,agradecimiento,aumentada,sin_acentos+sobra_letra+letras_cambiadas,334
+"Gracias, muy útil",agradecimiento,escrita,,335
+"gracias, muy utiil",agradecimiento,aumentada,sin_acentos+sobra_letra,335
+"Genial, gracias",agradecimiento,escrita,,336
+"genial, gracisa",agradecimiento,aumentada,sin_acentos+letras_cambiadas,336
+"Ok, muchas gracias",agradecimiento,escrita,,337
+"ok, mucahs garx",agradecimiento,aumentada,sin_acentos+abreviatura+letras_cambiadas+letras_cambiadas,337
+"Va, gracias",agradecimiento,escrita,,338
+"Va, garx",agradecimiento,aumentada,abreviatura+letras_cambiadas,338
+"Sale, gracias",agradecimiento,escrita,,339
+"Saale, garx",agradecimiento,aumentada,abreviatura+letras_cambiadas+sobra_letra,339
+Gracias bot,agradecimiento,escrita,,340
+grcaias bot,agradecimiento,aumentada,sin_acentos+letras_cambiadas,340
+Gracias por la información,agradecimiento,escrita,,341
+garx por la informaciion,agradecimiento,aumentada,sin_acentos+abreviatura+letras_cambiadas+sobra_letra,341
+"Gracias, ya entendí",agradecimiento,escrita,,342
+"Graccias, ya entendí",agradecimiento,aumentada,sobra_letra,342
+"Listo, gracias",agradecimiento,escrita,,343
+"listo, gfax",agradecimiento,aumentada,sin_acentos+abreviatura+tecla_vecina,343
+Gracias de verdad,agradecimiento,escrita,,344
+gracias de verdaad,agradecimiento,aumentada,sin_acentos+sobra_letra,344
+Muy agradecido,agradecimiento,escrita,,345
+muy abradecido,agradecimiento,aumentada,sin_acentos+tecla_vecina,345
+Muy agradecida,agradecimiento,escrita,,346
+Muy agraddcida,agradecimiento,aumentada,tecla_vecina,346
+Se agradece,agradecimiento,escrita,,347
+se aradece,agradecimiento,aumentada,sin_acentos+falta_letra,347
+"Gracias, me quedó claro",agradecimiento,escrita,,348
+"Gracias, me qeudó claor",agradecimiento,aumentada,letras_cambiadas+letras_cambiadas,348
+Gracias por responder,agradecimiento,escrita,,349
+Graias por responder,agradecimiento,aumentada,falta_letra,349
+Mil gracias por todo,agradecimiento,escrita,,350
+mil graias por tood,agradecimiento,aumentada,sin_acentos+falta_letra+letras_cambiadas,350
+"Gracias, eso era todo lo que necesitaba",agradecimiento,escrita,,351
+"Gracias, eso era tdo lo q necesitaba",agradecimiento,aumentada,abreviatura+falta_letra,351
+"Super, gracias",agradecimiento,escrita,,352
+"Suuper, grax",agradecimiento,aumentada,abreviatura+sobra_letra,352
+"Gracias, muy amable",agradecimiento,escrita,,353
+"Gracias, muy amabel",agradecimiento,aumentada,letras_cambiadas,353
+"Excelente servicio, gracias",agradecimiento,escrita,,354
+"Exceletne servicio, grcaias",agradecimiento,aumentada,letras_cambiadas+letras_cambiadas,354
+"Te pasaste, gracias",agradecimiento,escrita,,355
+"te pasasste, gracias",agradecimiento,aumentada,sin_acentos+sobra_letra,355
+"Gracias, ya lo resolví",agradecimiento,escrita,,356
+"graciaas, ya lo resolvi",agradecimiento,aumentada,sin_acentos+sobra_letra,356
+"De acuerdo, gracias",agradecimiento,escrita,,357
+"de acuerdo, grsx",agradecimiento,aumentada,sin_acentos+abreviatura+tecla_vecina,357
+"Bien, gracias",agradecimiento,escrita,,358
+"bin, gracias",agradecimiento,aumentada,sin_acentos+falta_letra,358
+Gracias por explicarme,agradecimiento,escrita,,359
+graciaas por explicarje,agradecimiento,aumentada,sin_acentos+tecla_vecina+sobra_letra,359
+Un millón de gracias,agradecimiento,escrita,,360
+un mkllon de graias,agradecimiento,aumentada,sin_acentos+tecla_vecina+falta_letra,360
+Adiós,despedida,escrita,,361
+adiso,despedida,aumentada,sin_acentos+letras_cambiadas,361
+Bye bye,despedida,escrita,,362
+bye bye,despedida,aumentada,sin_acentos,362
+Chao,despedida,escrita,,363
+caho,despedida,aumentada,sin_acentos+letras_cambiadas,363
+Chau,despedida,escrita,,364
+Chua,despedida,aumentada,letras_cambiadas,364
+Hasta pronto,despedida,escrita,,365
+hsata pronto,despedida,aumentada,sin_acentos+letras_cambiadas,365
+Hasta mañana,despedida,escrita,,366
+hsta manana,despedida,aumentada,sin_acentos+falta_letra,366
+Me voy,despedida,escrita,,367
+Ya me voy,despedida,escrita,,368
+ya me voy,despedida,aumentada,sin_acentos,368
+Nos vemos luego,despedida,escrita,,369
+Nos vemps ljego,despedida,aumentada,tecla_vecina+tecla_vecina,369
+Cuídate,despedida,escrita,,370
+Cuídtae,despedida,aumentada,letras_cambiadas,370
+Hasta la próxima,despedida,escrita,,371
+Hsta la próxima,despedida,aumentada,falta_letra,371
+Terminar,despedida,escrita,,372
+Terninar,despedida,aumentada,tecla_vecina,372
+Cerrar chat,despedida,escrita,,373
+Cerrar caht,despedida,aumentada,letras_cambiadas,373
+Fin,despedida,escrita,,374
+fin,despedida,aumentada,sin_acentos,374
+Eso es todo,despedida,escrita,,375
+Eso es tdo,despedida,aumentada,falta_letra,375
+Ya terminé,despedida,escrita,,376
+Ya terniné,despedida,aumentada,tecla_vecina,376
+Me retiro,despedida,escrita,,377
+me rtiro,despedida,aumentada,sin_acentos+falta_letra,377
+Que estés bien,despedida,escrita,,378
+que estse bin,despedida,aumentada,sin_acentos+letras_cambiadas+falta_letra,378
+"Hasta luego, bot",despedida,escrita,,379
+"hssta luuego, bot",despedida,aumentada,sin_acentos+sobra_letra+tecla_vecina,379
+"Sale, nos vemos",despedida,escrita,,380
+"sale, nos vmos",despedida,aumentada,sin_acentos+falta_letra,380
+"Bueno, adiós",despedida,escrita,,381
+"bueno, aeios",despedida,aumentada,sin_acentos+tecla_vecina,381
+Exit,despedida,escrita,,382
+Ezit,despedida,aumentada,tecla_vecina,382
+Quit,despedida,escrita,,383
+Quti,despedida,aumentada,letras_cambiadas,383
+Ya no necesito nada,despedida,escrita,,384
+Ya no necsito nada,despedida,aumentada,falta_letra,384
+Hasta otra,despedida,escrita,,385
+hsata otra,despedida,aumentada,sin_acentos+letras_cambiadas,385
+Seguimos luego,despedida,escrita,,386
+Seguimos lugo,despedida,aumentada,falta_letra,386
+Luego te escribo,despedida,escrita,,387
+luego te esxribo,despedida,aumentada,sin_acentos+tecla_vecina,387
+Me despido,despedida,escrita,,388
+me depido,despedida,aumentada,sin_acentos+falta_letra,388
+Adiosito,despedida,escrita,,389
+adiostio,despedida,aumentada,sin_acentos+letras_cambiadas,389
+Nos vemos mañana,despedida,escrita,,390
+Nos vejos mañnaa,despedida,aumentada,tecla_vecina+letras_cambiadas,390
+Que tengas buen día,despedida,escrita,,391
+Que tenas ben día,despedida,aumentada,falta_letra+falta_letra,391
+Bye,despedida,escrita,,392
+Por ahora es todo,despedida,escrita,,393
+por ahora es tood,despedida,aumentada,sin_acentos+letras_cambiadas,393
+Hasta la vista,despedida,escrita,,394
+Hzsta la vista,despedida,aumentada,tecla_vecina,394
+Me desconecto,despedida,escrita,,395
+me desxonecto,despedida,aumentada,sin_acentos+tecla_vecina,395
+Salir del chat,despedida,escrita,,396
+sair del cjat,despedida,aumentada,sin_acentos+tecla_vecina+falta_letra,396
+"Ya no tengo dudas, adiós",despedida,escrita,,397
+"Ya no tngo duda, adiós",despedida,aumentada,falta_letra+falta_letra,397
+"Buenas noches, me voy",despedida,escrita,,398
+"Buenas noxhes, me voy",despedida,aumentada,tecla_vecina,398
+"Ok, bye",despedida,escrita,,399
+"ok, bye",despedida,aumentada,sin_acentos,399
+Cierro sesión,despedida,escrita,,400
+ciwrro sesion,despedida,aumentada,sin_acentos+tecla_vecina,400
+¿Cuánto cuesta el estacionamiento?,desconocida,escrita,,401
+"disculpa, cuanto cuwsta el estackonamiento?",desconocida,aumentada,sin_acentos+tecla_vecina+tecla_vecina,401
+¿Dónde pago mi mensualidad?,desconocida,escrita,,402
+dode psgo mi mensualidad?,desconocida,aumentada,sin_acentos+falta_letra+tecla_vecina,402
+No me deja entrar mi correo institucional,desconocida,escrita,,403
+"hola, no me deja entrar mi correo instituional",desconocida,aumentada,sin_acentos+falta_letra,403
+Se me bloqueó la cuenta del portal,desconocida,escrita,,404
+"oye, se me bliqueo la cuena del portal",desconocida,aumentada,sin_acentos+falta_letra+tecla_vecina,404
+¿Cómo cambio mi contraseña?,desconocida,escrita,,405
+como cambbio mi contrasena?,desconocida,aumentada,sin_acentos+sobra_letra,405
+¿Va a llover hoy?,desconocida,escrita,,406
+¿Va a llover hoy? grcias,desconocida,aumentada,falta_letra,406
+¿Qué hay de comer en la cafetería?,desconocida,escrita,,407
+"hola, q hay de comr en la cafeteia?!!",desconocida,aumentada,sin_acentos+abreviatura+falta_letra+falta_letra,407
+¿Dónde está el gimnasio?,desconocida,escrita,,408
+dlnde essta el gimnasio?,desconocida,aumentada,sin_acentos+sobra_letra+tecla_vecina,408
+Quiero darme de baja temporal,desconocida,escrita,,409
+quiero dare de baja temporla,desconocida,aumentada,sin_acentos+falta_letra+letras_cambiadas,409
+¿Cómo me cambio a otra carrera?,desconocida,escrita,,410
+¿Cóom me cambiio a otra carrera?!!,desconocida,aumentada,letras_cambiadas+sobra_letra,410
+¿Cuándo es el examen de inglés?,desconocida,escrita,,411
+¿Cuándo es el exmen de inglés?!!,desconocida,aumentada,falta_letra,411
+¿Quién ganó el partido ayer?,desconocida,escrita,,412
+"hola, quien gano el parrido ayer?",desconocida,aumentada,sin_acentos+tecla_vecina,412
+Cuéntame un chiste,desconocida,escrita,,413
+"disculppa, cuemtame un chiste por favor",desconocida,aumentada,sin_acentos+tecla_vecina+sobra_letra,413
+¿Cuál es la capital de Francia?,desconocida,escrita,,414
+cual es la capital de fracia?,desconocida,aumentada,sin_acentos+falta_letra,414
+¿Hay doctor en el campus?,desconocida,escrita,,415
+"Oye, ¿hay doctor en el capus?",desconocida,aumentada,falta_letra,415
+¿Dónde compro la sudadera de la universidad?,desconocida,escrita,,416
+donde comppro la sudadera de la universidad?,desconocida,aumentada,sin_acentos+sobra_letra,416
+¿Cuándo es la ceremonia de titulación?,desconocida,escrita,,417
+cuanod es la ceremonia de titulacino? gracias,desconocida,aumentada,sin_acentos+letras_cambiadas+letras_cambiadas,417
+Me robaron la mochila en el campus,desconocida,escrita,,418
+me robraon la mochila en el campus!!,desconocida,aumentada,sin_acentos+letras_cambiadas,418
+¿Hay transporte de la universidad?,desconocida,escrita,,419
+"disculpa, hay transporte de la universodad?!!",desconocida,aumentada,sin_acentos+tecla_vecina,419
+¿Tienen bolsa de trabajo?,desconocida,escrita,,420
+¿Tienne bolsa de trabajo?!!,desconocida,aumentada,letras_cambiadas,420
+¿Dónde hago mis prácticas profesionales?,desconocida,escrita,,421
+¿Dónde hafo mis pácticas profesionales?!!,desconocida,aumentada,tecla_vecina+falta_letra,421
+¿Cómo me uno al equipo de futbol?,desconocida,escrita,,422
+como me uno al equipo de futbil?,desconocida,aumentada,sin_acentos+tecla_vecina,422
+¿Cuándo son los exámenes finales?,desconocida,escrita,,423
+cando son los examenes finaless?!!,desconocida,aumentada,sin_acentos+sobra_letra+falta_letra,423
+¿Me ayudas con mi tarea de cálculo?,desconocida,escrita,,424
+¿Me ayuas con mi tarea de cálculo?,desconocida,aumentada,falta_letra,424
+Quiero poner una queja de un profesor,desconocida,escrita,,425
+kiero pondr una qeja de un profesor,desconocida,aumentada,sin_acentos+abreviatura+falta_letra+tecla_vecina,425
+¿Hay intercambio al extranjero?,desconocida,escrita,,426
+"oye, hay intercambio al extranjero? graax",desconocida,aumentada,sin_acentos+abreviatura+sobra_letra,426
+El wifi no funciona,desconocida,escrita,,427
+"oye, el wifi no funciiona",desconocida,aumentada,sin_acentos+sobra_letra,427
+¿Dónde imprimo un trabajo?,desconocida,escrita,,428
+"Hola, ¿dónde imprimmo un trabajo?",desconocida,aumentada,sobra_letra,428
+¿Cuánto cuesta la carrera completa?,desconocida,escrita,,429
+¿CCuánto cuesta la carrea completa?,desconocida,aumentada,sobra_letra+falta_letra,429
+¿Me puedes pedir una pizza?,desconocida,escrita,,430
+"una preguunta, me puedes pedir una pizza?!!",desconocida,aumentada,sin_acentos+sobra_letra,430
+Escríbeme un poema,desconocida,escrita,,431
+"disculpa, escribeme un poemma",desconocida,aumentada,sin_acentos+sobra_letra,431
+¿Qué opinas del gobierno?,desconocida,escrita,,432
+que opinas del goiberno?!!,desconocida,aumentada,sin_acentos+letras_cambiadas,432
+¿Cuándo es el puente de noviembre?,desconocida,escrita,,433
+"disculpa, cuando es el puenet de novkembre?",desconocida,aumentada,sin_acentos+letras_cambiadas+tecla_vecina,433
+Perdí mi credencial,desconocida,escrita,,434
+perid mi credencial grax,desconocida,aumentada,sin_acentos+abreviatura+letras_cambiadas,434
+¿Hay casilleros para estudiantes?,desconocida,escrita,,435
+hay casilleos pata estudiantes?!!,desconocida,aumentada,sin_acentos+falta_letra+tecla_vecina,435
+¿Venden boletos para el concierto?,desconocida,escrita,,436
+venden boletos pa el concierto!!,desconocida,aumentada,sin_acentos+abreviatura+falta_letra,436
+Quiero hablar con el rector,desconocida,escrita,,437
+"oye, kiero hablar con el reector!!",desconocida,aumentada,sin_acentos+abreviatura+sobra_letra,437
+¿Puedo llevar a mi perro al campus?,desconocida,escrita,,438
+"Una pregnuta, ¿pedo llevar a mi perro al campus? xfa",desconocida,aumentada,abreviatura+falta_letra+letras_cambiadas,438
+Facturación de pagos,desconocida,escrita,,439
+"discupla, facturacion de pagos",desconocida,aumentada,sin_acentos+letras_cambiadas,439
+¿Cómo descargo Office gratis?,desconocida,escrita,,440
+como descargo office gratis? graias,desconocida,aumentada,sin_acentos+falta_letra,440
+Ocupo enrolarme en las materias de enero,inscripcion,spanglish,,441
+ocpo enrolarme en las materias de eenro,inscripcion,aumentada,sin_acentos+letras_cambiadas+falta_letra,441
+¿Cuál es el deadline de la reinscripción?,inscripcion,spanglish,,442
+"Disculpa, ¿cuál es el dadline de la reinscripción?",inscripcion,aumentada,falta_letra,442
+¿Me das chance de inscribirme tarde?,inscripcion,spanglish,,443
+"Oye, ¿me das chance de inscribrime tarde? por favor",inscripcion,aumentada,letras_cambiadas,443
+"Ya hice el pago, ¿cómo checo que quedé inscrito?",inscripcion,spanglish,,444
+"Disxulpa, ya hice el pag,o ¿cómo checo que quedé inscrito?",inscripcion,aumentada,letras_cambiadas+tecla_vecina,444
+"Porfa, ¿cómo me enrolo para nuevo ingreso?",inscripcion,spanglish,,445
+"hoola, porfa, como me enrolo para nuevo ingreso? por favor",inscripcion,aumentada,sin_acentos+sobra_letra,445
+"Ocupo info de la reinscripción, me urge",inscripcion,spanglish,,446
+"Oye, ocupo innfo de la reinscripción, me urge!!",inscripcion,aumentada,sobra_letra,446
+¿Dónde checo mi horario?,horarios,spanglish,,447
+"oye, donde cheoc mi horario? por favor",horarios,aumentada,sin_acentos+letras_cambiadas,447
+"No me carga el horario en el portal, ¿lo pueden checar?",horarios,spanglish,,448
+"oye, no me carga el horario en el portql, lo pudden checar? gracias",horarios,aumentada,sin_acentos+tecla_vecina+tecla_vecina,448
+"Ocupo mi horario porfa, me urge",horarios,spanglish,,449
+"hola, ocupo mi horario porfa, me urhe",horarios,aumentada,sin_acentos+tecla_vecina,449
+¿Me mandan mi horario por mail?,horarios,spanglish,,450
+"una pregunta, me mandan mi hroario por maail?",horarios,aumentada,sin_acentos+sobra_letra+letras_cambiadas,450
+"Hey, ¿ya salió el horario del semestre?",horarios,spanglish,,451
+"hey, ya salio el horario del semstre?",horarios,aumentada,sin_acentos+falta_letra,451
+Ocupo checar mi kardex,constancias,spanglish,,452
+ocupo checar mi kardeex,constancias,aumentada,sin_acentos+sobra_letra,452
+¿Cómo pido mi transcript oficial?,constancias,spanglish,,453
+"una pregunta, como pido mi transript oficial?",constancias,aumentada,sin_acentos+falta_letra,453
+¿La constancia me llega por mail?,constancias,spanglish,,454
+la constancia me llegga por mail?,constancias,aumentada,sin_acentos+sobra_letra,454
+¿La constancia digital tiene validez o la ocupo física?,constancias,spanglish,,455
+"una pregunta, la constancia digital tidne validez o la ocupo fisica? gracias",constancias,aumentada,sin_acentos+tecla_vecina,455
+¿Cuánto tarda en salir mi constancia? La ocupo para el lunes,constancias,spanglish,,456
+cuanto tarda en saalir mi constancia? la ocupo para el lnes,constancias,aumentada,sin_acentos+falta_letra+sobra_letra,456
+Me urge una constancia para mi trabajo,constancias,spanglish,,457
+Me urge una consrancia para mi trabjao,constancias,aumentada,letras_cambiadas+tecla_vecina,457
+¿Cuál es el deadline para pedir beca?,becas,spanglish,,458
+"oye, cual es el deadline pa pedir beda?!!",becas,aumentada,sin_acentos+abreviatura+tecla_vecina,458
+"Me bajaron el porcentaje de beca, ¿por qué?",becas,spanglish,,459
+"Disculp,a me bajaron el porecntaje de beca, ¿por qué?!!",becas,aumentada,letras_cambiadas+letras_cambiadas,459
+¿Me dan chance de renovar la beca aunque reprobé una?,becas,spanglish,,460
+"disclupa, me dan chance de renovar la beca aunque reprobe una?",becas,aumentada,sin_acentos+letras_cambiadas,460
+¿Qué promedio ocupo para mantener mi beca?,becas,spanglish,,461
+"Una pregunta, ¿qué pormedio ocupo para mantener mi beca?",becas,aumentada,letras_cambiadas,461
+¿Puedo aplicar a beca Tec siendo de nuevo ingreso?,becas,spanglish,,462
+¿Puedo aplicar a beca Tec siendo de nuveo ingreso?,becas,aumentada,letras_cambiadas,462
+Ocupo info de becas porfa,becas,spanglish,,463
+ocupo inro de becas porfa,becas,aumentada,sin_acentos+tecla_vecina,463
+¿Cómo pido unos books prestados?,biblioteca,spanglish,,464
+"Oye, ¿cmóo piido unos books prestados?",biblioteca,aumentada,letras_cambiadas+sobra_letra,464
+¿Cuál es el deadline para regresar el libro?,biblioteca,spanglish,,465
+cial es el deadline pa regresar el libro?!!,biblioteca,aumentada,sin_acentos+abreviatura+tecla_vecina,465
+"Ocupo un libro para mi clase, ¿la biblio lo tiene?",biblioteca,spanglish,,466
+"oye, ocupo un liro para mi clase, la biblio lo tiene?",biblioteca,aumentada,sin_acentos+falta_letra,466
+¿Se puede reservar un cubículo en la biblio?,biblioteca,spanglish,,467
+"hola, se puuede reservar un cubiculo en la biblio?",biblioteca,aumentada,sin_acentos+sobra_letra,467
+¿Me avisan por mail cuando vence mi préstamo?,biblioteca,spanglish,,468
+me avsian por mail cuando vence mi pestamo?,biblioteca,aumentada,sin_acentos+falta_letra+letras_cambiadas,468
+¿Hay chance de renovar mi préstamo?,biblioteca,spanglish,,469
+"una pregunta, hay chance de renovar mi prstamo?",biblioteca,aumentada,sin_acentos+falta_letra,469
+¿Cuál es el mail de Servicios Escolares?,control_escolar,spanglish,,470
+"una preguntta, cual es el mail de servicios escolares?",control_escolar,aumentada,sin_acentos+sobra_letra,470
+¿Hay un inbox para mandar dudas a Control Escolar?,control_escolar,spanglish,,471
+hay un inbox para mandar dydas a control esccolar?!!,control_escolar,aumentada,sin_acentos+tecla_vecina+sobra_letra,471
+¿Me pasas el contacto de escolares?,control_escolar,spanglish,,472
+"una preugnta, me pasas el contacto de escolares?!!",control_escolar,aumentada,sin_acentos+letras_cambiadas,472
+¿Escolares tiene WhatsApp o solo mail?,control_escolar,spanglish,,473
+¿Escolares tiene WhatsApp o sool mail?,control_escolar,aumentada,letras_cambiadas,473
+Ocupo que escolares me corrija mi nombre en el sistema,control_escolar,spanglish,,474
+ocupo q escolares me corrija mi nomnre en el sistema,control_escolar,aumentada,sin_acentos+abreviatura+tecla_vecina,474
+Me urge hablar con alguien de escolares,control_escolar,spanglish,,475
+"oye, me urge hablra con aluien de escolares",control_escolar,aumentada,sin_acentos+falta_letra+letras_cambiadas,475
+Help,ayuda,spanglish,,476
+Hwlp,ayuda,aumentada,tecla_vecina,476
+"Help me, no sé qué hacer",ayuda,spanglish,,477
+"Hlep me, no sé qué hcer",ayuda,aumentada,letras_cambiadas+falta_letra,477
+¿Cómo funcionas? Explícame rápido,ayuda,spanglish,,478
+¿Cóno funcoinas? Explícame rápido,ayuda,aumentada,tecla_vecina+letras_cambiadas,478
+Help porfa,ayuda,spanglish,,479
+hlp pirfa,ayuda,aumentada,sin_acentos+falta_letra+tecla_vecina,479
+Ocupo info de qué puedes hacer,ayuda,spanglish,,480
+Ocupo info de qué puuedes hacer,ayuda,aumentada,sobra_letra,480
+"Hey, ¿qué opciones tienes?",ayuda,spanglish,,481
+"hey, q opciones tienws?",ayuda,aumentada,sin_acentos+abreviatura+tecla_vecina,481
+Hi,saludo,spanglish,,482
+Hey,saludo,spanglish,,483
+"Holi, ¿qué tal?",saludo,spanglish,,484
+"Holu, ¿qué tal?",saludo,aumentada,tecla_vecina,484
+"Hi, ¿cómo estás?",saludo,spanglish,,485
+"Hi, ¿cómo edtás?",saludo,aumentada,tecla_vecina,485
+Holis bot,saludo,spanglish,,486
+Hlis bot,saludo,aumentada,falta_letra,486
+"Hi, buenos días",saludo,spanglish,,487
+"hi, buenos das",saludo,aumentada,sin_acentos+falta_letra,487
+Thx,agradecimiento,spanglish,,488
+Thanks!,agradecimiento,spanglish,,489
+Thankks!,agradecimiento,aumentada,sobra_letra,489
+Ty,agradecimiento,spanglish,,490
+"Gracias, me salvaste",agradecimiento,spanglish,,491
+"graicas, me savlaste",agradecimiento,aumentada,sin_acentos+letras_cambiadas+letras_cambiadas,491
+"Thanks, muy útil",agradecimiento,spanglish,,492
+"thankks, muy util",agradecimiento,aumentada,sin_acentos+sobra_letra,492
+"Oki, gracias",agradecimiento,spanglish,,493
+"Oki, gracuas",agradecimiento,aumentada,tecla_vecina,493
+Ok thanks,agradecimiento,spanglish,,494
+Ok thamks,agradecimiento,aumentada,tecla_vecina,494
+Bye,despedida,spanglish,,495
+bye,despedida,aumentada,sin_acentos,495
+"Ok bye, gracias",despedida,spanglish,,496
+"Ok bye, gracais",despedida,aumentada,letras_cambiadas,496
+"Nos vemos, bye",despedida,spanglish,,497
+"nos vemow, bye",despedida,aumentada,sin_acentos+tecla_vecina,497
+"Bye bye, que estés bien",despedida,spanglish,,498
+"bye bye, que estes bine",despedida,aumentada,sin_acentos+letras_cambiadas,498
+"Oki, bye",despedida,spanglish,,499
+"oki, bye",despedida,aumentada,sin_acentos,499
+Mi password del portal no funciona,desconocida,spanglish,,500
+"oye, mi password del potral no funciona",desconocida,aumentada,sin_acentos+letras_cambiadas,500
+No puedo loguearme a Canvas,desconocida,spanglish,,501
+No puedo loguearme a Canvas graicas,desconocida,aumentada,letras_cambiadas,501
+¿Dónde está el gym?,desconocida,spanglish,,502
+"hoola, donde esta el gym?",desconocida,aumentada,sin_acentos+sobra_letra,502
+¿Cuál es el wifi del campus?,desconocida,spanglish,,503
+"disculpa, cual es el wifi del capus?!!",desconocida,aumentada,sin_acentos+falta_letra,503
+¿Me ayudas con la tarea del profe de cálculo?,desconocida,spanglish,,504
+"una pregunta, me ayudas con la taea del profe de calculo? por favor",desconocida,aumentada,sin_acentos+falta_letra,504
+¿Hay chance de cambiarme de carrera?,desconocida,spanglish,,505
+¿Hay chabce de cambiarme de carrera?!!!,desconocida,aumentada,sobra_letra+tecla_vecina,505

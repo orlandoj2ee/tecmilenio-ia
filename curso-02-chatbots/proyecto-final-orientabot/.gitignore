@@ -1,0 +1,8 @@
+# Datos grandes: se regeneran con scripts/paso_06_preparar_imagenes.py
+datos/rvl_cdip_parquet/
+datos/imagenes/
+__pycache__/
+logs/conversaciones/
+logs/imagenes/
+logs/revision.md
+app/recursos/usuario.jpg
