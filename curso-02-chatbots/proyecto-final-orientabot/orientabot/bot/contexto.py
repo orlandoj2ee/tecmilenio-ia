@@ -17,6 +17,7 @@ No se toca el gestor del Avance 1: esta clase lo envuelve.
 """
 import re
 
+from orientabot.bot.dedazos import corregir
 from orientabot.bot.gestor_avance1 import ARBOL, HOJAS, normalizar
 
 # hoja o nodo → su nodo padre (para seguir preguntando «al lado» de la última respuesta)
@@ -92,6 +93,17 @@ class ConContexto:
 
     # ----------------------------------------------------------------
     def _bajar(self, limpio):
+        """Baja con el texto tal cual y, donde se atore, con los DEDAZOS corregidos."""
+        hoja = self._bajar_exacto(limpio)
+        while not hoja and self.nodo:
+            corregido = corregir(limpio, self.nodo)
+            antes = self.nodo
+            hoja = self._bajar_exacto(corregido) if corregido != limpio else None
+            if self.nodo == antes:                   # ya no avanzó
+                break
+        return hoja
+
+    def _bajar_exacto(self, limpio):
         """Como el del Avance 1, pero si sus reglas no avanzan, prueba los SINÓNIMOS de la rama."""
         hoja = super()._bajar(limpio)
         while not hoja and self.nodo:

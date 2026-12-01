@@ -20,7 +20,7 @@ usuario ⇄ Streamlit ⇄ HTTP/JSON ⇄ API Flask ⇄ agente ⇄ chatbot (TF-IDF
 | `orientabot/texto/` | Preprocesamiento y clasificador de intenciones |
 | `orientabot/vision/` | Clasificador de documentos |
 | `orientabot/bot/` | Árboles de diálogo y contexto |
-| `pruebas/` | 40 pruebas automáticas |
+| `pruebas/` | 44 pruebas automáticas |
 | `scripts/` | Entrenamiento y evaluación (Avance 2) |
 
 ## API
