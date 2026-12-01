@@ -5,17 +5,18 @@ Lo usan la evaluación (instrucción 8) y el chatbot (instrucción 9).
 import json
 from functools import lru_cache
 
-import torch
+import numpy as np
 
 from orientabot.config import MODELOS
 from orientabot.vision.clases import CLASES
-from orientabot.vision.modelos import crear_cnn
-from orientabot.vision.transformaciones import abrir, transformacion
+from orientabot.vision.transformaciones import a_arreglo, abrir
 
 
 @lru_cache(maxsize=None)          # se carga una vez, aunque se pidan muchas predicciones
 def cargar_cnn(red=None, modo=None):
-    """Carga la red. Sin argumentos: la ganadora (modelos/cnn_mejor.json)."""
+    """Carga la red en PyTorch (para evaluar y exportar). Sin argumentos: la ganadora."""
+    import torch                                # solo aquí: la API no necesita PyTorch
+    from orientabot.vision.modelos import crear_cnn
     if red is None:
         mejor = json.loads((MODELOS / 'cnn_mejor.json').read_text())
         red, modo = mejor['red'], mejor['modo']
@@ -25,11 +26,21 @@ def cargar_cnn(red=None, modo=None):
     return modelo
 
 
+@lru_cache(maxsize=None)
+def cargar_onnx():
+    """La misma CNN, en ONNX: es la que usan la API y la nube."""
+    import onnxruntime as ort
+    opciones = ort.SessionOptions()
+    opciones.intra_op_num_threads = 2           # la nube tiene pocos núcleos
+    opciones.enable_cpu_mem_arena = False       # no apartar memoria de más
+    return ort.InferenceSession(str(MODELOS / 'cnn.onnx'), opciones, providers=['CPUExecutionProvider'])
+
+
 def clasificar_imagen(ruta, modelo=None):
-    """Regresa (clase, confianza, {clase: probabilidad}) para una imagen del disco."""
-    modelo = modelo or cargar_cnn()
-    x = transformacion(entrenamiento=False)(abrir(ruta)).unsqueeze(0)   # lote de 1
-    with torch.no_grad():
-        probas = torch.softmax(modelo(x), dim=1)[0].numpy()
+    """Regresa (clase, confianza, {clase: probabilidad}) para una imagen."""
+    modelo = modelo or cargar_onnx()
+    z = modelo.run(None, {'imagen': a_arreglo(abrir(ruta))})[0][0]
+    e = np.exp(z - z.max())                     # softmax: puntajes → probabilidades
+    probas = e / e.sum()
     i = int(probas.argmax())
     return CLASES[i], float(probas[i]), dict(zip(CLASES, probas.round(3).tolist()))

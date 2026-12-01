@@ -30,7 +30,9 @@ def asegurar_api(espera=120):
     if os.environ.get('API_URL'):                        # API remota: no es nuestra
         return False
     # Popen no espera a que termine: el hijo sigue corriendo aparte.
-    proceso = subprocess.Popen([sys.executable, '-m', 'api.servidor'], cwd=RAIZ)
+    # MALLOC_…: los bloques de más de 128 KB se devuelven al sistema al liberarse (menos RAM).
+    entorno = {'MALLOC_MMAP_THRESHOLD_': '131072', **os.environ}
+    proceso = subprocess.Popen([sys.executable, '-m', 'api.servidor'], cwd=RAIZ, env=entorno)
     atexit.register(proceso.terminate)                   # si la app se cierra, la API también
     limite = time.monotonic() + espera
     while time.monotonic() < limite and proceso.poll() is None:   # poll() None = sigue vivo

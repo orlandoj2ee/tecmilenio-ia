@@ -1,15 +1,14 @@
-# Versiones fijas: las mismas con las que se entrenó y se probó. Python 3.12.
-# torch CPU por enlace directo: el de PyPI trae CUDA (gigas) y la nube no tiene GPU.
-# Streamlit Cloud busca este archivo junto a la app; por eso vive en app/.
-torch @ https://download.pytorch.org/whl/cpu/torch-2.14.1%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl
-torchvision @ https://download.pytorch.org/whl/cpu/torchvision-0.29.1%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl
+# Versiones fijas, probadas con Python 3.12. Streamlit Cloud busca este archivo junto a la app.
+# La nube solo PREDICE: usa ONNX Runtime. PyTorch solo hace falta para entrenar (ver scripts/).
+onnxruntime==1.32.0
 numpy==2.2.6
+scipy==1.15.3
 scikit-learn==1.7.2
 joblib==1.6.0
 nltk==3.10.3
 pillow==12.3.0
+pandas==2.3.3
 Flask==3.1.3
 waitress==3.0.2
 requests==2.34.2
 streamlit==1.65.0
-pandas==2.3.3

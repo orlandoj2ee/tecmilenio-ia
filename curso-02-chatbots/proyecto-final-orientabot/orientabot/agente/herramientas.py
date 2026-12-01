@@ -8,8 +8,15 @@ Por eso se pueden cambiar o simular en las pruebas sin tocar al agente.
   vision        imagen                                  documento, confianza, probabilidades
   interpretar   intención + documento + lo declarado    mensaje que une las dos cosas
 """
+from concurrent.futures import ThreadPoolExecutor
+
 from orientabot.bot.asistente import OrientaBotMultimodal, interpretar
 from orientabot.vision.prediccion import clasificar_imagen
+
+
+# UN solo hilo para la CNN. Si infieren los 4 hilos del servidor, cada uno se queda con su
+# propia reserva de memoria: medido, 546 MB contra 346 MB. A cambio, las fotos hacen fila.
+HILO_CNN = ThreadPoolExecutor(max_workers=1)
 
 
 class Herramientas:
@@ -22,7 +29,7 @@ class Herramientas:
         return self.bot.responder(texto)           # sin imagen: la visión la decide el agente
 
     def vision(self, imagen):
-        documento, confianza, probas = clasificar_imagen(imagen)   # desempaca la tupla en 3 variables
+        documento, confianza, probas = HILO_CNN.submit(clasificar_imagen, imagen).result()   # 3 variables
         return {'documento': documento, 'confianza_imagen': confianza, 'probas_imagen': probas}
 
     def interpretar(self, intencion, documento, confianza, declarado):

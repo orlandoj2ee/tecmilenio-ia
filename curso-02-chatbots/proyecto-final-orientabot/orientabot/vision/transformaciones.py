@@ -10,8 +10,8 @@ Pasos, en orden:
   5. Tensor + normalizar   con la media y desviación de ImageNet, porque así
                            se entrenó la red que vamos a reutilizar
 """
+import numpy as np
 from PIL import Image, ImageOps
-from torchvision import transforms
 
 TAMANO = 224
 # Media y desviación estándar de ImageNet, por canal (R, G, B).
@@ -45,6 +45,7 @@ def transformacion(entrenamiento=False, incluir_base=True):
 
     incluir_base=False: la imagen ya viene con base() aplicada (cache en memoria).
     """
+    from torchvision import transforms      # aquí y no arriba: la nube no lo tiene
     pasos = [transforms.Lambda(base)] if incluir_base else []
     if entrenamiento:
         pasos += [
@@ -55,6 +56,13 @@ def transformacion(entrenamiento=False, incluir_base=True):
         ]
     pasos += [transforms.ToTensor(), transforms.Normalize(MEDIA_IMAGENET, DESV_IMAGENET)]
     return transforms.Compose(pasos)
+
+
+def a_arreglo(imagen):
+    """Lo mismo que transformacion(entrenamiento=False), pero solo con NumPy (para ONNX)."""
+    x = np.asarray(base(imagen), dtype=np.float32) / 255                    # 0–255 → 0–1
+    x = (x - np.float32(MEDIA_IMAGENET)) / np.float32(DESV_IMAGENET)        # normalizar por canal
+    return x.transpose(2, 0, 1)[None]       # (alto, ancho, canal) → (lote de 1, canal, alto, ancho)
 
 
 def abrir(ruta):
