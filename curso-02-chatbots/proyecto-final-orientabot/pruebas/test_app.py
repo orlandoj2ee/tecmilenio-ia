@@ -82,6 +82,23 @@ class PruebasApp(unittest.TestCase):
         self.assertFalse(at.exception, at.exception)
         self.assertIn('Peticiones', [m.label for m in at.metric])
 
+    def test_9_explicacion_correcta(self):
+        """Salió de las capturas: el 48 % era de horarios, no de «desconocida»."""
+        at = self.app()
+
+        def turno(frase):
+            at.chat_input[0].set_value(frase).run()
+            self.textos(at)
+            return at.session_state.historial[-1]['detalle'], [m.value for m in at.markdown]
+        d, md = turno('quiero aprender matematicas')
+        self.assertEqual((d['intencion'], d['intencion_modelo']), ('desconocida', 'horarios'))
+        self.assertTrue([m for m in md if 'el SVM dijo **horarios**' in m and 'final **desconocida**' in m])
+        self.assertEqual(turno('me interesa saber de becas')[0]['modo'], 'nuevo')
+        d, md = turno('solicitar')
+        self.assertEqual((d['modo'], d['nodo']), ('arbol', 'becas_solicitar'))
+        self.assertTrue([m for m in md if 'sigo en el mismo trámite' in m])
+        self.assertTrue([m for m in turno('requisitos y fechas')[1] if 'el SVM dijo **inscripcion**' in m])
+
 
 if __name__ == '__main__':
     unittest.main()

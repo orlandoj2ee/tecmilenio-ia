@@ -243,16 +243,23 @@ def dibujar_detalle(r):
         st.caption(f'{r["ms"]:.0f} ms en el agente · {r["ms_total"]} ms en total')
         if r['fallas']:
             st.warning('Falló: ' + ', '.join(r['fallas']))
-        modo = {'nuevo': '🆕 tema nuevo', 'seguimiento': '🔗 seguimiento del tema anterior',
+        modo = {'nuevo': '🆕 tema nuevo', 'arbol': '🌳 sigo en el mismo trámite', 'seguimiento': '🔗 seguimiento del tema anterior',
                 'retoma': '↩️ retomé donde nos quedamos', 'duda': '❓ no estuve seguro'}.get(r.get('modo'))
         if modo:
             st.markdown(f'**Contexto:** {modo}')
         if r.get('intencion'):
-            st.markdown(f'**1. Texto** → intención **{r["intencion"]}** '
-                        f'(confianza {r["confianza"]:.0%})'
-                        + (f' · rama del árbol: `{r["nodo"]}`' if r.get('nodo') else ''))
+            # La confianza es del SVM. Si el contexto o la duda cambiaron la intención,
+            # se muestran las dos: el porcentaje nunca debe quedar junto a otra intención.
+            svm = r.get('intencion_modelo') or r['intencion']
+            if svm == r['intencion']:
+                texto = f'**1. Texto** → intención **{svm}** (confianza {r["confianza"]:.0%})'
+            else:
+                texto = (f'**1. Texto** → el SVM dijo **{svm}** (confianza {r["confianza"]:.0%}) '
+                         f'→ intención final **{r["intencion"]}**')
+            st.markdown(texto + (f' · rama del árbol: `{r["nodo"]}`' if r.get('nodo') else ''))
             if r.get('top3'):
-                st.caption('Top 3 del modelo: ' + ' · '.join(f'{k} {v:.0%}' for k, v in r['top3'].items()))
+                st.caption('Top 3 del modelo: ' + ' · '.join(f'{k} {v:.0%}' for k, v in
+                                                                sorted(r['top3'].items(), key=lambda x: -x[1])))
         if r.get('documento'):
             st.markdown(f'**2. Imagen** → **{r["documento"]}** (confianza {r["confianza_imagen"]:.0%})')
             st.bar_chart(r['probas_imagen'], horizontal=True, height=180)

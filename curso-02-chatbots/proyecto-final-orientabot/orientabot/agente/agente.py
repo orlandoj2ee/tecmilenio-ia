@@ -103,7 +103,7 @@ class AgenteOrientaBot:
             return None
         # A la traza van los datos cortos; el texto completo ya viene en la respuesta.
         corto = {k: v for k, v in salida.items()
-                 if k in ('intencion', 'confianza', 'modo', 'nodo', 'documento', 'confianza_imagen')}
+                 if k in ('intencion', 'intencion_modelo', 'confianza', 'modo', 'nodo', 'documento', 'confianza_imagen')}
         self._anotar('ejecutar', nombre, 'agente', corto or {'ok': True}, inicio)
         return salida
 

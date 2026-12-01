@@ -213,7 +213,10 @@ class ConContexto:
             salida, modo = {'intencion': 'desconocida', 'nodo': None,
                             'respuesta': RESPUESTA_DUDA}, 'duda'
         if salida is None:
+            tema = self.tema if self.nodo else None     # ¿ya estábamos dentro de un árbol?
             salida = super().responder(texto)           # el gestor del Avance 1, tal cual
+            if tema and salida.get('intencion') == tema:
+                modo = 'arbol'                          # sigue en él: no es un tema nuevo
         salida['confianza'] = deteccion['confianza']
         salida['modo'] = modo
         salida['intencion_modelo'] = deteccion['intencion']   # lo que dijo el SVM, antes del contexto
