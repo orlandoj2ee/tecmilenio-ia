@@ -23,6 +23,7 @@ import streamlit as st
 from PIL import Image, ImageOps
 
 import cliente_api
+from api import memoria
 from arranque import asegurar_api
 from orientabot.bot.registro import Registro
 from orientabot.config import DATOS
@@ -217,6 +218,14 @@ def tablero():
         a.metric('Confianza texto', f'{m["confianza_texto"]:.0%}')
     if m['confianza_imagen'] is not None:
         b.metric('Confianza imagen', f'{m["confianza_imagen"]:.0%}')
+    # RAM: la de la API viene de /metricas; la de Streamlit la mide este mismo proceso.
+    api, app, caja = m.get('memoria_api'), memoria.proceso(), m.get('memoria_contenedor')
+    if api and app:
+        a.metric('RAM API', f'{api["mb"]} MB', help=f'Pico: {api["pico_mb"]} MB')
+        b.metric('RAM Streamlit', f'{app["mb"]} MB', help=f'Pico: {app["pico_mb"]} MB')
+    if caja:
+        st.caption(f'Contenedor: {caja["mb"]} MB de {caja["limite_mb"]} MB'
+                   + (f' · pico {caja["pico_mb"]} MB' if caja['pico_mb'] else ''))
     if m['intenciones']:
         st.caption('Intenciones')
         st.bar_chart(m['intenciones'], horizontal=True, height=200)

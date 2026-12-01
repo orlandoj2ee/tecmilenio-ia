@@ -81,6 +81,7 @@ class PruebasApp(unittest.TestCase):
         [t for t in at.toggle if 'Monitoreo' in t.label][0].set_value(True).run()
         self.assertFalse(at.exception, at.exception)
         self.assertIn('Peticiones', [m.label for m in at.metric])
+        self.assertIn('RAM Streamlit', [m.label for m in at.metric])
 
     def test_9_explicacion_correcta(self):
         """Salió de las capturas: el 48 % era de horarios, no de «desconocida»."""

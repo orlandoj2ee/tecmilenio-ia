@@ -3,11 +3,14 @@
   ¿Qué vigila?   servicio → peticiones, errores, latencia (p50, p95)
                  modelos  → intenciones, confianza media, dudas, documentos
                  usuarios → 👍 / 👎 por intención
+  memoria  → RAM de la API y del contenedor (ver memoria.py)
 Vive en la RAM: si el servidor se reinicia, los contadores vuelven a cero.
 """
 import threading
 import time
 from collections import Counter, OrderedDict, deque
+
+from api import memoria
 
 VENTANA = 500            # latencias que se recuerdan por ruta (memoria acotada)
 VOTABLES = 500           # respuestas recientes que todavía se pueden calificar
@@ -91,4 +94,6 @@ class Monitoreo:
                 'bien': sum(v['bien'] for v in self.votos.values()),
                 'mal': sum(v['mal'] for v in self.votos.values()),
                 'votos': {k: dict(v) for k, v in self.votos.items()},
+                'memoria_api': memoria.proceso(),             # Flask + modelos
+                'memoria_contenedor': memoria.contenedor(),   # todo junto, con su límite
             }

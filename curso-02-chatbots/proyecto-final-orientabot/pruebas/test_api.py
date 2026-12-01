@@ -178,6 +178,21 @@ class PruebasAPI(unittest.TestCase):
                   {'peticion': 'x', 'valor': []}]:
             self.error(self.c.post('/feedback', json=d), 400, 'feedback_invalido')
 
+    def test_memoria(self):
+        import tempfile
+        from pathlib import Path
+        from api import memoria
+        m = self.c.get('/metricas').json['memoria_api']
+        self.assertGreater(m['mb'], 0)
+        self.assertGreaterEqual(m['pico_mb'], m['mb'])
+        with tempfile.TemporaryDirectory() as d:                 # cgroup falso
+            self.assertIsNone(memoria.contenedor(d))              # no hay archivos
+            Path(d, 'memory.max').write_text('max\n')
+            self.assertIsNone(memoria.contenedor(d))              # sin límite (tu PC)
+            Path(d, 'memory.max').write_text(str(2700 * memoria.MB))
+            Path(d, 'memory.current').write_text(str(400 * memoria.MB))
+            self.assertEqual(memoria.contenedor(d), {'mb': 400, 'pico_mb': None, 'limite_mb': 2700})
+
 
 if __name__ == '__main__':
     unittest.main()
