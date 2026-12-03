@@ -5,7 +5,7 @@ runOnSave = true
 [theme]
 base = "light"
 primaryColor = "#5B21B6"              # morado: botones, enlaces, foco
-backgroundColor = "#FFFFFF"
+backgroundColor = "#22C55E"             # TEST: verde fuerte (antes #FFFFFF)
 secondaryBackgroundColor = "#F3EEFF"  # barra lateral y cajas
 textColor = "#1F1B2D"
 font = "sans serif"
