@@ -33,8 +33,8 @@ GUARDAR = os.environ.get('GUARDAR_LOGS') == '1'
 RECURSOS = Path(__file__).parent / 'recursos'
 # Avatar del usuario: su foto si existe app/recursos/usuario.jpg; si no, un emoji.
 AVATAR_USUARIO = str(RECURSOS / 'usuario.jpg') if (RECURSOS / 'usuario.jpg').exists() else '🧑‍🎓'
-# Colores inspirados en Tecmilenio (los mismos de .streamlit/config.toml)
-AZUL, VERDE, CELESTE = '#2C425D', '#C4D53C', '#24A2DC'
+# Paleta morado + ámbar (los mismos de .streamlit/config.toml)
+MORADO, AMBAR, LILA = '#5B21B6', '#F59E0B', '#8B5CF6'
 
 st.set_page_config(page_title='OrientaBot', page_icon=str(RECURSOS / 'orientabot.svg'), layout='centered')
 
@@ -46,19 +46,19 @@ st.logo(str(logo_usuario if logo_usuario.exists() else RECURSOS / 'orientabot.sv
 # Cosmética: encabezado con degradado, burbujas del chat y botones.
 st.markdown(f'''
 <style>
-  .banner {{ background: linear-gradient(110deg, {AZUL} 0%, {AZUL} 55%, {CELESTE} 100%);
+  .banner {{ background: linear-gradient(110deg, {MORADO} 0%, {MORADO} 55%, {LILA} 100%);
             color: white; padding: 18px 22px; border-radius: 14px; margin-bottom: 6px;
-            border-bottom: 5px solid {VERDE}; }}
+            border-bottom: 5px solid {AMBAR}; }}
   .banner h1 {{ color: white; margin: 0; font-size: 2.0rem; }}
-  .banner p  {{ color: #dfe8f1; margin: 4px 0 0; font-size: 0.95rem; }}
+  .banner p  {{ color: #EDE9FE; margin: 4px 0 0; font-size: 0.95rem; }}
   [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]),
   [data-testid="stChatMessage"]:has(img[alt="user avatar"]) {{
-            background: #F4F8E3; border-left: 4px solid {VERDE}; }}
+            background: #FEF3C7; border-left: 4px solid {AMBAR}; }}
   [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) {{
-            background: #EEF3F8; border-left: 4px solid {AZUL}; }}
-  [data-testid="stSidebar"] .stButton button {{ border: 1px solid {AZUL}33; text-align: left; }}
-  [data-testid="stSidebar"] .stButton button:hover {{ border-color: {VERDE}; color: {AZUL}; }}
-  .aviso {{ font-size: 0.75rem; color: #6b7a8a; }}
+            background: #F3EEFF; border-left: 4px solid {MORADO}; }}
+  [data-testid="stSidebar"] .stButton button {{ border: 1px solid {MORADO}33; text-align: left; }}
+  [data-testid="stSidebar"] .stButton button:hover {{ border-color: {AMBAR}; color: {MORADO}; }}
+  .aviso {{ font-size: 0.75rem; color: #6B6480; }}
 </style>''', unsafe_allow_html=True)
 
 

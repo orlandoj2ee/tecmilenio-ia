@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <!-- Ícono propio de OrientaBot: globo de chat con birrete. No es el logo de Tecmilenio. -->
-  <rect x="4" y="10" width="56" height="38" rx="10" fill="#2C425D"/>
-  <path d="M18 48 L14 60 L28 48 Z" fill="#2C425D"/>
-  <path d="M32 18 L50 26 L32 34 L14 26 Z" fill="#C4D53C"/>
-  <path d="M22 30 V37 C22 41 42 41 42 37 V30 L32 34 Z" fill="#C4D53C" opacity="0.85"/>
-  <line x1="50" y1="26" x2="50" y2="36" stroke="#24A2DC" stroke-width="2.5"/>
-  <circle cx="50" cy="38" r="2.6" fill="#24A2DC"/>
+  <rect x="4" y="10" width="56" height="38" rx="10" fill="#5B21B6"/>
+  <path d="M18 48 L14 60 L28 48 Z" fill="#5B21B6"/>
+  <path d="M32 18 L50 26 L32 34 L14 26 Z" fill="#F59E0B"/>
+  <path d="M22 30 V37 C22 41 42 41 42 37 V30 L32 34 Z" fill="#F59E0B" opacity="0.85"/>
+  <line x1="50" y1="26" x2="50" y2="36" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="50" cy="38" r="2.6" fill="#8B5CF6"/>
 </svg>
