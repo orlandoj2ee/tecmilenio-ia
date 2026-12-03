@@ -1,12 +1,11 @@
 [server]
 runOnSave = true
 
-# Colores inspirados en la identidad de Tecmilenio (fuente: análisis de terceros del logo,
-# no el manual oficial). Para ajustarlos, cambia los valores y recarga la página.
+# Paleta morado + ámbar (cambio del 2 dic 2026; antes azul Tecmilenio).
 [theme]
 base = "light"
-primaryColor = "#2C425D"              # azul oscuro: botones, enlaces, foco
+primaryColor = "#5B21B6"              # morado: botones, enlaces, foco
 backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#EEF3F8"  # barra lateral y cajas
-textColor = "#1F2D3D"
+secondaryBackgroundColor = "#F3EEFF"  # barra lateral y cajas
+textColor = "#1F1B2D"
 font = "sans serif"
